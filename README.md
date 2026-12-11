@@ -173,6 +173,36 @@ docker compose up --build    # builds corpus.db from the committed archive if mi
 Or any Node 22 host: `npm ci && npm run build:db && npm run build && npm start`
 (with `TURSO_*` unset, the corpus is read from `data/corpus.db`).
 
+## Self-updating (latest PIB releases, daily)
+
+The corpus keeps itself current via the **Self-update PIB corpus** GitHub
+Action (`.github/workflows/self-update.yml`, daily 02:30 UTC + manual
+trigger):
+
+1. `pipeline/update.py` re-enumerates the last 3 PIB month listings and
+   fetches only the releases that are missing on disk (≈dozens of requests
+   on a normal day — the harvester is resumable and polite).
+2. The index and notes are rebuilt deterministically. The corpus window
+   is a **rolling 3 years anchored to the latest indexed release date**
+   (not the wall clock), so rebuilds from the same archive stay
+   byte-identical and CI's determinism check keeps passing; releases older
+   than the window leave the index as the window slides.
+3. The index is migrated to Turso (`--resume` — only new rows travel) and
+   the harvested data (`data/pib/`, `stats.json`, `notes.json`) is
+   committed back to `main` by the bot. If nothing changed, nothing is
+   committed or migrated.
+
+Prerequisites: the `TURSO_*` repo secrets (step 2 of Deploy) and
+`contents: write` for the workflow token (default). Run it manually any
+time: **Actions → Self-update PIB corpus → Run workflow** (optionally with
+`force_migrate` to re-copy to Turso even when nothing changed). Locally:
+`python3 pipeline/update.py [--dry-run]`.
+
+Note: the harvester talks to pib.gov.in from the runner. If PIB ever
+blocks GitHub-hosted IPs, run the same `pipeline/update.py` +
+`scripts/migrate-to-turso.mjs --resume` sequence on a VPS cron instead —
+nothing else changes.
+
 ## Repo layout
 
 ```

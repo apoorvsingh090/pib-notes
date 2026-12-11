@@ -140,6 +140,25 @@ def build():
     con = sqlite3.connect(DB_PATH)
     con.executescript(SCHEMA)
 
+    # Rolling 3-year window, anchored to the latest date in the harvest
+    # index (deterministic given the archive — no wall-clock timestamps).
+    # Releases dated before the cutoff stay on disk but leave the index,
+    # so the corpus always covers (latest - 3 years .. latest).
+    cutoff = ""
+    try:
+        with open(os.path.join(DATA, "pib", "index.json")) as f:
+            idx = json.load(f)
+        latest_idx = max((m.get("date") or "") for m in idx.values())
+        if latest_idx:
+            yy, mm, dd = (int(x) for x in latest_idx.split("-"))
+            try:
+                cutoff = dt.date(yy - 3, mm, dd).isoformat()
+            except ValueError:  # Feb 29 -> Feb 28
+                cutoff = dt.date(yy - 3, mm, 28).isoformat()
+    except Exception:
+        cutoff = ""
+    log("window cutoff: %s" % (cutoff or "(none)"))
+
     n_rel = n_pas = total_words = 0
     ministries = {}
     earliest = latest = None
@@ -160,6 +179,8 @@ def build():
         if not body.strip():
             continue
         date = rec.get("date") or ""
+        if cutoff and date and date < cutoff:
+            continue
         ministry = (rec.get("ministry") or "").strip() or "Unknown"
         title = (rec.get("title") or "").strip()
         words = int(rec.get("words") or len(body.split()))
@@ -227,7 +248,7 @@ def build():
         "digest": digest.hexdigest(),
         "schema": "pib-corpus/1",
     }
-    with open(STATS_PATH, "w") as f:
+    with open(STATS_PATH, "w", encoding="utf-8") as f:
         json.dump(stats, f, indent=2, sort_keys=True)
         f.write("\n")
     log("stats digest: %s -> %s" % (stats["digest"][:16], STATS_PATH))

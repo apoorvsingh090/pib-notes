@@ -3,6 +3,14 @@
   "agreements_mous": [
    {
     "date": "2026-12-11",
+    "fact": "Defence cooperation is an important pillar of this partnership and is guided by the Memorandum of Understanding on Defence Cooperation signed in July 2016.",
+    "ministry": "Ministry of Defence",
+    "prid": "2348471",
+    "title": "5th India–Kenya Joint Defence Cooperation Committee Meeting held in New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348471"
+   },
+   {
+    "date": "2026-12-11",
     "fact": "With the objective of ensuring the availability of quality seeds to farmers and promoting the seed business through cooperatives, a Memorandum of Understanding (MoU) for seed business between Bharatiya Beej Sahakari Samiti Limited (BBSSL) and VEGFED will be exchanged during the programme.",
     "ministry": "Ministry of Cooperation",
     "prid": "2348272",
@@ -4792,14 +4800,6 @@
     "prid": "2216176",
     "title": "Dr. Abhilaksh Likhi, Secretary, Department of Fisheries, Visits ICAR-CIBA, Chennai and Interacts with Shrimp Farmers",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2216176"
-   },
-   {
-    "date": "2026-01-16",
-    "fact": "An MoU was signed between HIL (India) Limited and SKUAST-K for the joint implementation of the GEF/UNIDO FARM Project (Financing Agrochemical Reduction and Management) in the Kashmir region.",
-    "ministry": "Ministry of Chemicals and Fertilizers :\nDepartment of Chemicals and Petrochemicals",
-    "prid": "2215412",
-    "title": "DCPC Organises Farmer Training Programme at SKUAST-K to Promote Safe Pesticide Use and IPM Practices",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2215412"
    }
   ],
   "appointments": [
@@ -7285,6 +7285,22 @@
    }
   ],
   "awards_honours": [
+   {
+    "date": "2026-12-11",
+    "fact": "Droupadi Murmu, conferred the Shilp Guru Awards and National Handicrafts Awards for the year 2025 at Dr.",
+    "ministry": "Ministry of Textiles",
+    "prid": "2348461",
+    "title": "President of India Smt. Droupadi Murmu Confers Shilp Guru and National Handicrafts Awards for the year 2025",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348461"
+   },
+   {
+    "date": "2026-12-11",
+    "fact": "The President of India, Smt Droupadi Murmu, presented Shilp Guru and National Handicrafts Awards 2025 in New Delhi today (December 11, 2026).",
+    "ministry": "President's Secretariat",
+    "prid": "2348282",
+    "title": "PRESIDENT OF INDIA PRESENTS SHILP GURU AND NATIONAL HANDICRAFTS AWARDS FOR THE YEAR 2025",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348282"
+   },
    {
     "date": "2026-12-07",
     "fact": "The Post Graduate Gold Medal was conferred upon Utkarsh Shukla, while the Undergraduate Silver Medal and Post Graduate Silver Medal were awarded to Shruti Priya and Shivang Paliwal, respectively.",
@@ -12068,25 +12084,57 @@
     "prid": "2070234",
     "title": "AIR MARSHAL AJAY KUMAR ARORA TAKES OVER AS AIR OFFICER-IN-CHARGE MAINTENANCE OF IAF",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2070234"
-   },
-   {
-    "date": "2024-10-29",
-    "fact": "Lt Muskan Sharma was awarded the Silver Medal for First in Merit, Best All-Rounder Award.",
-    "ministry": "Ministry of Defence",
-    "prid": "2069366",
-    "title": "Army Hospital (R&R) hosts Commissioning Ceremony for VII Batch of Military Nursing Cadets",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2069366"
-   },
-   {
-    "date": "2024-10-24",
-    "fact": "Shri Jayant Chaudhary awarded cash prize of Rs 06 lakh to four bronze medalists of WorldSkills, and two lakh each to the experts, who trained them.",
-    "ministry": "Ministry of Skill Development and Entrepreneurship",
-    "prid": "2067874",
-    "title": "Union Minister Shri Jayant Chaudhary felicitates WorldSkills 2024 winners",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2067874"
    }
   ],
   "big_figures": [
+   {
+    "date": "2026-12-11",
+    "fact": "Under the Assistance to Persons with Disabilities for Purchase/Fitting of Aids and Appliances (ADIP) Scheme , assistive devices and appliances have been provided to 2.57 lakh Divyangjan during 2026, facilitating greater mobility, independence and participation in everyday activities.",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "prid": "2348476",
+    "title": "Year-End Review 2026: Overview of Schemes and Key Achievements of the Department of Empowerment of Persons with Disabilities",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348476"
+   },
+   {
+    "date": "2026-12-11",
+    "fact": "HLL Lifecare Limited, a Mini Ratna Central Public Sector Enterprise (CPSE) under the Ministry of Health and Family Welfare, has contributed a dividend of ₹91.91 crore to the Government of India for the financial year 2025–26.",
+    "ministry": "Ministry of Health and Family Welfare",
+    "prid": "2348472",
+    "title": "HLL Lifecare Limited Contributes ₹91.91 Crore Dividend to Government of India for FY 2025–26",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348472"
+   },
+   {
+    "date": "2026-12-11",
+    "fact": "Being implemented across 88 blood centres in all 14 districts of Kerala, the initiative has achieved 100% digitisation of core inventory and blood tracking workflows and reduced blood wastage from 18% to 7% in Government Blood Banks.",
+    "ministry": "Ministry of Personnel, Public Grievances & Pensions",
+    "prid": "2348424",
+    "title": "Department of Administrative Reforms and Public Grievances (DARPG) organises 23rd National e-Governance Webinar on Government Process Re-engineering for Digital Transformation",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348424"
+   },
+   {
+    "date": "2026-12-11",
+    "fact": "A key initiative highlighted was the revival of the Ramrekha Reservoir through ₹40 lakh from district resources, enabling it to support drinking-water supply to nearby villages.",
+    "ministry": "Ministry of Jal Shakti",
+    "prid": "2348392",
+    "title": "Department of Drinking Water & Sanitation Organises 15th District Collectors’ Peyjal Samvad",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348392"
+   },
+   {
+    "date": "2026-12-11",
+    "fact": "Railway has identified nearly 3 lakh domestic PNG connections across Railway residential colonies and quarters.",
+    "ministry": "Ministry of Railways",
+    "prid": "2348388",
+    "title": "Indian Railways Takes Major Step Towards Cleaner Energy with PNG Transition Conclave 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348388"
+   },
+   {
+    "date": "2026-12-11",
+    "fact": "Between April 1 and November 30, 2026, a total of 1.94 crore Digital Life Certificates were generated across the country, registering a growth of 25.82 per cent over the corresponding period last year.",
+    "ministry": "Ministry of Personnel, Public Grievances & Pensions",
+    "prid": "2348362",
+    "title": "Union Minister Dr. Jitendra Singh Assures All India NPS Employees Federation of Taking Up Its Representation on NPS and UPS with Concerned Authorities",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348362"
+   },
    {
     "date": "2026-12-11",
     "fact": "Towards making cooperative banks in Bihar modern, technologically advanced and secure, the Union Home Minister and Minister of Cooperation will inaugurate the upgraded Core Banking Solution, ‘Finacle 10.2.25’, under the approved ₹200 crore scheme.",
@@ -16838,54 +16886,6 @@
     "prid": "2327125",
     "title": "Agri-Voltaics",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2327125"
-   },
-   {
-    "date": "2026-10-22",
-    "fact": "He also noted that over 3.5 crore Lakhpati Didis have been created in villages while the government works on the target of creating 6 crore Lakhpati Didis, alongside the generation of 70 lakh new jobs under the Pradhan Mantri Viksit Bharat Rozgar Yojana and zero tax on incomes up to 12 lakh rupees for the middle class.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2327006",
-    "title": "Prime Minister Shri Narendra Modi addresses the NDTV World Summit 2026 in New Delhi",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2327006"
-   },
-   {
-    "date": "2026-10-22",
-    "fact": "In our villages, more than 3.5 crore women have become Lakhpati Didis, and we are working toward the goal of creating 6 crore Lakhpati Didis.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2326985",
-    "title": "English rendering of PM's address in NDTV World Summit",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2326985"
-   },
-   {
-    "date": "2026-10-22",
-    "fact": "He handed over to Haryana Agriculture Minister Shri Shyam Singh Rana, on behalf of the state government, an approval letter for financial assistance of ₹1,343.06 crore to construct 28,422 permanent houses under the Pradhan Mantri Awas Yojana–Gramin.",
-    "ministry": "Ministry of Agriculture &\nFarmers Welfare",
-    "prid": "2326933",
-    "title": "“Save both people and fields”: Union Minister Shri Shivraj Singh Chouhan launches nationwide ‘Khet Bachao Abhiyan’ from Taraori in Karnal",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2326933"
-   },
-   {
-    "date": "2026-10-22",
-    "fact": "With respect to financial investigations the meeting was apprised that the same resulted in the seizure or attachment of 125 immovable properties valued at ₹9,828.17 lakh and 60 movable assets worth ₹703.83 lakh belonging to drug traffickers.",
-    "ministry": "Ministry of Social Justice & Empowerment",
-    "prid": "2326852",
-    "title": "Union Secretary MoSJ&E Shri Sudhansh Pant Lauds J&K’s Grassroots Welfare Outreach, Whole-Of-Government Approach Against Drug Abuse",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2326852"
-   },
-   {
-    "date": "2026-10-22",
-    "fact": "Against the total funds allotted for PM-DAKSH from 2020-21 to 2023-24 amounting to ₹276.47 crore, actual expenditure of ₹309.5 crore had been incurred till date.",
-    "ministry": "Ministry of Social Justice & Empowerment",
-    "prid": "2326836",
-    "title": "1, 87,305 Candidates Trained and Placed 96,162 During 2020-21 to 2023-24 under PM-DAKSH Scheme",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2326836"
-   },
-   {
-    "date": "2026-10-22",
-    "fact": "Shri Surya Pratap Shahi, Minister of Agriculture, Uttar Pradesh, highlighted the state’s plan to solarise all 16 lakh agricultural tubewells whose electricity bills have been waived, supported by dedicated grid infrastructure.",
-    "ministry": "Ministry of New and Renewable Energy",
-    "prid": "2326832",
-    "title": "AgriVoltaics World Conference 2026",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2326832"
    }
   ],
   "cabinet_approvals": [
@@ -31297,6 +31297,14 @@
   "scheme_launches": [
    {
     "date": "2026-12-11",
+    "fact": "Launched on December 15, 2024, the Jalvahak Scheme aims to facilitate a modal shift of cargo from road and rail to inland waterways by incentivising long-distance cargo transportation.",
+    "ministry": "Ministry of Ports, Shipping and Waterways",
+    "prid": "2348487",
+    "title": "IWAI Holds Stakeholder Conference in Kolkata to Promote Expanded Jalvahak Scheme",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348487"
+   },
+   {
+    "date": "2026-12-11",
     "fact": "Additionally, the Ministry’s National Tribal Cuisine Repository Portal will be launched as a comprehensive platform for documenting, preserving, and promoting the diverse food traditions of tribal communities across India.",
     "ministry": "Ministry of Tribal Affairs",
     "prid": "2348265",
@@ -36086,14 +36094,6 @@
     "prid": "2245908",
     "title": "Government has enacted “Sexual Harassment of Women at Workplace Act, 2013” which aims to provide protection to women against sexual harassment at workplace",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2245908"
-   },
-   {
-    "date": "2026-03-27",
-    "fact": "In order to strengthen transparency and accessibility in service delivery with respect to reliefs and rehabilitation to women in distress, MWCD launched Mission Shakti Dashboard, on 22.01.2025 (https://missionshakti.wcd.gov.in/).",
-    "ministry": "Ministry of Women and Child Development",
-    "prid": "2245906",
-    "title": "Government of India has enacted Immoral Traffic (Prevention) Act, 1956 to address trafficking and commercial sexual exploitation and related offences",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2245906"
    }
   ]
  },

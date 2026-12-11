@@ -14,6 +14,11 @@ python3 build_corpus.py
 
 # 3. Extract high-yield UPSC notes -> src/data/notes.json
 python3 extract_notes.py
+
+# 4. Incremental self-update (daily GitHub Action does exactly this)
+python3 update.py            # re-enumerate last 3 month listings, fetch
+                             # only missing releases, then rebuild 2+3
+python3 update.py --dry-run  # offline: window + missing-file counts
 ```
 
 ## Data layout

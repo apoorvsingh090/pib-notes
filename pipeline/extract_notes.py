@@ -27,6 +27,7 @@ machine enter the output, so CI can rebuild and `git diff` for bit-exact
 parity.
 """
 
+import datetime as dt
 import gzip
 import json
 import os
@@ -83,6 +84,24 @@ INITIALS = re.compile(r"^[A-Z]{1,3}/?[A-Z]{0,3}$")
 MAX_FACT = 320
 
 
+def window_cutoff():
+    """Rolling 3-year cutoff anchored to the latest indexed release date
+    (mirrors build_corpus.py — deterministic given the archive)."""
+    try:
+        with open(os.path.join(ROOT, "data", "pib", "index.json")) as f:
+            idx = json.load(f)
+        latest = max((m.get("date") or "") for m in idx.values())
+        if latest:
+            yy, mm, dd = (int(x) for x in latest.split("-"))
+            try:
+                return dt.date(yy - 3, mm, dd).isoformat()
+            except ValueError:  # Feb 29 -> Feb 28
+                return dt.date(yy - 3, mm, 28).isoformat()
+    except Exception:
+        pass
+    return ""
+
+
 def sentences(body):
     for para in body.split("\n\n"):
         for s in SENT_SPLIT.split(para):
@@ -92,6 +111,8 @@ def sentences(body):
 
 
 def main():
+    cutoff = window_cutoff()
+    sys.stderr.write("window cutoff: %s\n" % (cutoff or "(none)"))
     out = {cat: [] for cat, _ in CATEGORIES}
     files = []
     for root_, _, names in os.walk(RELEASES):
@@ -109,6 +130,9 @@ def main():
             continue
         body = rec.get("body") or ""
         if not body:
+            continue
+        rdate = rec.get("date") or ""
+        if cutoff and rdate and rdate < cutoff:
             continue
         hit = {cat: False for cat, _ in CATEGORIES}
         for s in sentences(body):
@@ -132,7 +156,7 @@ def main():
 
     payload = {"schema": "pib-notes/1", "categories": out}
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
-    with open(OUT_PATH, "w") as f:
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1, sort_keys=True)
         f.write("\n")
     for cat, _ in CATEGORIES:
