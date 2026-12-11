@@ -1,0 +1,100 @@
+{
+  "digest": "0e95ad0ebbe91ba5102d85f855e12281b87b65ec9e05fa79d4a16feafc557e03",
+  "earliest": "2023-12-11",
+  "latest": "2026-12-11",
+  "ministries": 81,
+  "passages": 94414,
+  "per_month": {
+    "": 304,
+    "2023-12": 1051,
+    "2024-01": 1039,
+    "2024-02": 1427,
+    "2024-03": 823,
+    "2024-04": 280,
+    "2024-05": 349,
+    "2024-06": 791,
+    "2024-07": 1298,
+    "2024-08": 1296,
+    "2024-09": 1378,
+    "2024-10": 1239,
+    "2024-11": 1323,
+    "2024-12": 1592,
+    "2025-01": 1140,
+    "2025-02": 1198,
+    "2025-03": 1527,
+    "2025-04": 1072,
+    "2025-05": 849,
+    "2025-06": 904,
+    "2025-07": 1459,
+    "2025-08": 1599,
+    "2025-09": 1337,
+    "2025-10": 1378,
+    "2025-11": 1410,
+    "2025-12": 2159,
+    "2026-01": 1331,
+    "2026-02": 1895,
+    "2026-03": 2094,
+    "2026-04": 1187,
+    "2026-05": 996,
+    "2026-06": 1249,
+    "2026-07": 1756,
+    "2026-08": 1630,
+    "2026-09": 1408,
+    "2026-10": 1595,
+    "2026-11": 1202,
+    "2026-12": 433
+  },
+  "releases": 46998,
+  "schema": "pib-corpus/1",
+  "top_ministries": [
+    [
+      "Prime Minister's Office",
+      5290
+    ],
+    [
+      "Ministry of Defence",
+      2978
+    ],
+    [
+      "Ministry of Science & Technology",
+      1771
+    ],
+    [
+      "Ministry of Commerce & Industry",
+      1492
+    ],
+    [
+      "Ministry of Finance",
+      1410
+    ],
+    [
+      "Ministry of Home Affairs",
+      1367
+    ],
+    [
+      "Ministry of Communications",
+      1257
+    ],
+    [
+      "Ministry of Agriculture &\nFarmers Welfare",
+      1228
+    ],
+    [
+      "Ministry of Social Justice & Empowerment",
+      1062
+    ],
+    [
+      "Ministry of Health and Family Welfare",
+      1029
+    ],
+    [
+      "Ministry of Personnel, Public Grievances & Pensions",
+      1029
+    ],
+    [
+      "Ministry of Culture",
+      923
+    ]
+  ],
+  "words": 25501530
+}

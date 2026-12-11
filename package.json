@@ -1,0 +1,36 @@
+{
+  "name": "pib-notes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UPSC note maker grounded in every English PIB press release of the last three years — ask questions, get exam-ready notes with citations.",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000 -H 0.0.0.0",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:db": "python3 pipeline/build_corpus.py && python3 pipeline/extract_notes.py",
+    "harvest": "python3 pipeline/harvest.py --all"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "next": "16.5.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vitest": "^3"
+  },
+  "comments": {
+    "z-ai-web-dev-sdk": "optional runtime provider for the sandbox; intentionally NOT a dependency so public installs stay clean — see src/lib/llm.ts"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-500.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Anton";
+  src: url("/fonts/anton.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JBMono";
+  src: url("/fonts/jbmono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JBMono";
+  src: url("/fonts/jbmono-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@theme inline {
+  --color-ink: #17202e;
+  --color-dim: #55606f;
+  --color-faint: #8a94a0;
+  --color-bg: #faf7f0;
+  --color-paper: #ffffff;
+  --color-panel: #f4f0e6;
+  --color-panel2: #efe9db;
+  --color-line: #e3dccc;
+  --color-line2: #d3cab4;
+  --color-navy: #12325f;
+  --color-navy-deep: #0c2444;
+  --color-saffron: #d96d17;
+  --color-saffron-deep: #b45410;
+  --color-green: #1e7a46;
+  --color-red: #b3261e;
+  --font-sans: "InterVar", system-ui, -apple-system, sans-serif;
+  --font-display: "Anton", "Arial Narrow", Impact, sans-serif;
+  --font-mono: "JBMono", ui-monospace, "SF Mono", monospace;
+}
+
+html {
+  background: var(--color-bg);
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background:
+    radial-gradient(1100px 500px at 90% -8%, rgba(217, 109, 23, 0.06), transparent 60%),
+    radial-gradient(900px 480px at -8% 108%, rgba(18, 50, 95, 0.05), transparent 60%),
+    var(--color-bg);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(217, 109, 23, 0.28);
+  color: #17202e;
+}
+
+/* thin scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d3cab4 transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #d3cab4;
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.display {
+  font-family: var(--font-display);
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  line-height: 0.96;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* the tricolor gazette rule */
+.tricolor {
+  height: 3px;
+  background: linear-gradient(
+    to right,
+    #d96d17 0%,
+    #d96d17 33.3%,
+    #f5f2e9 33.3%,
+    #f5f2e9 66.6%,
+    #1e7a46 66.6%,
+    #1e7a46 100%
+  );
+}
+
+.hairline {
+  border-bottom: 1px solid var(--color-line);
+}
+
+/* citation chip — chakra blue */
+.cite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.3rem;
+  height: 1.3rem;
+  padding: 0 0.28rem;
+  margin: 0 0.1rem;
+  vertical-align: 1px;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: #12325f;
+  background: rgba(18, 50, 95, 0.08);
+  border: 1px solid rgba(18, 50, 95, 0.3);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+.cite:hover {
+  background: var(--color-navy);
+  color: #fff;
+  border-color: transparent;
+}
+
+/* typing caret */
+.caret::after {
+  content: "▌";
+  color: var(--color-saffron);
+  animation: blink 1s steps(2) infinite;
+  margin-left: 1px;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* rise-in for messages */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.rise {
+  animation: rise 0.28s ease both;
+}
+
+/* marquee ticker */
+@keyframes slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker {
+  animation: slide 70s linear infinite;
+}
+.ticker:hover {
+  animation-play-state: paused;
+}
+
+.card-hover {
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+.card-hover:hover {
+  border-color: var(--color-line2);
+  background: var(--color-panel);
+  transform: translateY(-1px);
+}
+
+.link-ink {
+  color: var(--color-navy);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(18, 50, 95, 0.35);
+  transition: all 0.15s ease;
+}
+.link-ink:hover {
+  color: var(--color-saffron-deep);
+  border-color: var(--color-saffron);
+}
+
+/* exam-register left rule on note blocks */
+.register {
+  border-left: 3px solid var(--color-saffron);
+  padding-left: 1.1rem;
+}
+
+/* stamp-like label */
+.stamp {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  color: var(--color-saffron-deep);
+  border: 1px dashed rgba(180, 84, 16, 0.5);
+  border-radius: 3px;
+  padding: 0.14rem 0.5rem;
+  text-transform: uppercase;
+}
+
+/* source card flash on citation click */
+.flash {
+  border-color: #d96d17 !important;
+  box-shadow: 0 0 0 3px rgba(217, 109, 23, 0.15);
+}
