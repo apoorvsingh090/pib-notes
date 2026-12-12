@@ -103,11 +103,18 @@ function anthropicModel(): string {
   return (process.env.LLM_MODEL || "").trim() || "claude-sonnet-4-5";
 }
 
-/** Output-token cap: protects free quotas / spend. Default 700 (~500 words). */
+/**
+ * Output-token cap: protects free quotas / spend. Default 700 (~500 words),
+ * but 2000 on FreeAI — its Auto routes may front-load reasoning tokens, and
+ * a 700 cap can be consumed before any visible content is emitted
+ * (observed as empty streams from auto/chat:free). Explicit
+ * LLM_MAX_TOKENS always wins (clamped 128–2000; raise the clamp here first
+ * if you set it higher).
+ */
 export function maxOutputTokens(): number {
   const n = parseInt(process.env.LLM_MAX_TOKENS || "", 10);
-  if (!Number.isFinite(n)) return 700;
-  return Math.min(2000, Math.max(128, n));
+  if (Number.isFinite(n)) return Math.min(2000, Math.max(128, n));
+  return isFreeAiBase() ? 2000 : 700;
 }
 
 type Provider = "openai" | "anthropic" | "zai" | "none";
