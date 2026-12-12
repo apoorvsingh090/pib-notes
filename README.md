@@ -107,14 +107,14 @@ npm test    # vitest
   (all four exam sections, invention ban, honesty rule), zero-LLM extractive
   mode, citation format, stats parity with the committed digest
 
-## Deploy it free (Vercel + Turso + OpenRouter free tier)
+## Deploy it free (Vercel + Turso + FreeAI free tier)
 
 The searchable index lives in **Turso** (remote SQLite/libSQL, FTS5) and is
 queried over HTTP via `@libsql/client` — **no database file in the repo or
 the deployment**, so this app deploys on serverless/Vercel. Total running
-cost: **$0/month** (Vercel Hobby + Turso free tier + OpenRouter free
-models). Locally/Docker, with no Turso vars set, the app falls back to the
-file index from `npm run build:db` (`data/corpus.db`).
+cost: **$0/month** (Vercel Hobby + Turso free tier + FreeAI free tier).
+Locally/Docker, with no Turso vars set, the app falls back to the file
+index from `npm run build:db` (`data/corpus.db`).
 
 1. **Create the Turso database** (free): sign up at [turso.tech](https://turso.tech), then:
    ```bash
@@ -128,7 +128,7 @@ file index from `npm run build:db` (`data/corpus.db`).
    FTS index from the committed release archive on the runner and copies it
    to Turso (`scripts/migrate-to-turso.mjs`), verifying row counts.
    Re-run whenever the corpus is re-harvested.
-3. **Get a free OpenRouter key** at [openrouter.ai/keys](https://openrouter.ai/keys).
+3. **Get a free FreeAI token** at [freeai.com/settings/api](https://www.freeai.com/settings/api) (sign in free, no card).
 4. **Import in Vercel**: [vercel.com/new](https://vercel.com/new) → Import
    GitHub repo (`vercel.json` caps the chat function at 60s). Environment
    variables (Production):
@@ -136,32 +136,34 @@ file index from `npm run build:db` (`data/corpus.db`).
    | Variable | Value |
    | --- | --- |
    | `LLM_PROVIDER` | `openai` |
-   | `OPENAI_BASE_URL` | `https://openrouter.ai/api/v1` |
-   | `OPENAI_API_KEY` | your `sk-or-…` key |
-   | `LLM_MODEL` | *(leave empty)* — defaults to a current free model (`google/gemma-4-26b-a4b-it:free`; see `OPENROUTER_DEFAULT_FREE_MODEL` in `src/lib/llm.ts`) |
+   | `OPENAI_BASE_URL` | `https://www.freeai.com/api/v1` |
+   | `OPENAI_API_KEY` | your FreeAI API token (or set `FREEAI_API_KEY` instead) |
+   | `LLM_MODEL` | *(leave empty)* — defaults to FreeAI's `auto/chat:free` route (see `FREEAI_DEFAULT_MODEL` in `src/lib/llm.ts`) |
    | `TURSO_DATABASE_URL` | `libsql://…` from step 1 |
    | `TURSO_AUTH_TOKEN` | token from step 1 |
 
-   Optional: `OPENROUTER_HTTP_REFERER` = your domain, `LLM_MAX_TOKENS=700`.
-5. **Deploy**, then verify `GET /api/stats` shows ~46,998 releases /
-   ~94,414 passages and `llm: openai / google/gemma-4-26b-a4b-it:free`.
+   Optional: `LLM_MAX_TOKENS=700`.
+5. **Deploy**, then verify `GET /api/stats` shows ~47,019 releases /
+   ~94,456 passages and `llm: openai / auto/chat:free`.
 
-Free-model notes: whichever `:free` model you pick, OpenRouter may return
-`429`s — upstream providers rate-limit popular free models, and OpenRouter
-also applies per-key caps to free-tier usage (higher once the account holds
-purchased credits; free models still cost $0/token — see current limits in
-your OpenRouter settings). The app tries fallback free models
-(`LLM_FALLBACK_MODELS`, default on OpenRouter: another `:free` model, then
-the `openrouter/free` auto-router) and then degrades to the deterministic
-extractive notes instead of erroring.
+Free-model notes: FreeAI routes across free providers and falls back
+server-side when one is busy (100 req/min per account, no daily cap
+claimed; every request $0/token). Its Auto routes are coding-tuned, so
+compare answer quality against the alternative below. The app also tries
+its own fallback (`LLM_FALLBACK_MODELS`, default on FreeAI:
+`auto/coding:free`) and then degrades to the deterministic extractive
+notes instead of erroring. **Alternative:** OpenRouter works unchanged —
+set `OPENAI_BASE_URL=https://openrouter.ai/api/v1` with an
+`sk-or-…` key (empty `LLM_MODEL` defaults to
+`google/gemma-4-26b-a4b-it:free` there).
 
 **Public-deployment guards are built in** (`src/lib/rateLimit.ts`):
 `/api/chat` is rate-limited per IP (`RATE_LIMIT_MAX` per
 `RATE_LIMIT_WINDOW_MS`, default 20/min), messages are capped at 2,000 chars
 (8,000 total), and output is capped by `LLM_MAX_TOKENS` (default 700).
 On serverless the limiter is per-instance — good against naive abuse; add
-Upstash Redis if you need strict global limits. Also consider a spend/usage
-cap on your OpenRouter key settings, and keep the independent-study-aid
+Upstash Redis if you need strict global limits. Also consider usage limits
+on your FreeAI token settings, and keep the independent-study-aid
 disclaimer (already in the footer) intact.
 
 ### Alternative: Docker/VPS with the local DB

@@ -4,6 +4,8 @@ import {
   openAiModelCandidates,
   OPENROUTER_DEFAULT_FREE_MODEL,
   OPENROUTER_DEFAULT_FREE_FALLBACKS,
+  FREEAI_DEFAULT_MODEL,
+  FREEAI_DEFAULT_FALLBACKS,
 } from "@/lib/llm";
 import { buildExtractNotes, type Source } from "@/lib/notes";
 
@@ -89,6 +91,15 @@ describe("openAiModelCandidates", () => {
       const c = openAiModelCandidates();
       expect(c[0]).toBe(OPENROUTER_DEFAULT_FREE_MODEL);
       expect(c.slice(1)).toEqual(OPENROUTER_DEFAULT_FREE_FALLBACKS);
+    });
+  });
+
+  it("defaults to FreeAI auto routes on a FreeAI base URL", () => {
+    withEnv({ OPENAI_BASE_URL: "https://www.freeai.com/api/v1" }, () => {
+      const c = openAiModelCandidates();
+      expect(c[0]).toBe(FREEAI_DEFAULT_MODEL);
+      expect(c[0]).toBe("auto/chat:free");
+      expect(c.slice(1)).toEqual(FREEAI_DEFAULT_FALLBACKS);
     });
   });
 

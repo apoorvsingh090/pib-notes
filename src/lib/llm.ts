@@ -17,7 +17,9 @@
  * lock-in, no build-time secrets. Env is read per request, so a Docker image
  * can be configured at runtime. Output is capped via LLM_MAX_TOKENS
  * (default 700). Pointing OPENAI_BASE_URL at OpenRouter with no LLM_MODEL
- * selects a free model (OPENROUTER_DEFAULT_FREE_MODEL) with free fallbacks.
+ * selects a free model (OPENROUTER_DEFAULT_FREE_MODEL) with free fallbacks;
+ * pointing it at FreeAI (https://www.freeai.com/api/v1) selects the
+ * auto/chat:free route (FREEAI_DEFAULT_MODEL) — this deployment's trial.
  */
 
 export interface LlmMessage {
@@ -57,6 +59,16 @@ export const OPENROUTER_DEFAULT_FREE_FALLBACKS = [
   "openrouter/free",
 ];
 
+/**
+ * FreeAI (https://www.freeai.com/api/v1) defaults, used when the base URL
+ * points there and no LLM_MODEL is set. auto/chat:free is FreeAI's fast
+ * general-chat Auto route (server-side fallback across free providers,
+ * 100 req/min per account, no daily cap claimed); auto/coding:free is the
+ * second attempt if the chat route errors/empties before producing text.
+ */
+export const FREEAI_DEFAULT_MODEL = "auto/chat:free";
+export const FREEAI_DEFAULT_FALLBACKS = ["auto/coding:free"];
+
 function openAiBase(): string {
   return (process.env.OPENAI_BASE_URL || "https://api.openai.com/v1").replace(/\/+$/, "");
 }
@@ -65,11 +77,16 @@ function isOpenRouterBase(base = openAiBase()): boolean {
   return base.includes("openrouter.ai");
 }
 
-/** OPENROUTER_API_KEY is accepted as an alias when pointing at OpenRouter. */
+function isFreeAiBase(base = openAiBase()): boolean {
+  return base.includes("freeai.com");
+}
+
+/** Provider-specific key aliases: OPENROUTER_API_KEY / FREEAI_API_KEY. */
 function openAiKey(): string | undefined {
   return (
     process.env.OPENAI_API_KEY ||
-    (isOpenRouterBase() ? process.env.OPENROUTER_API_KEY : undefined)
+    (isOpenRouterBase() ? process.env.OPENROUTER_API_KEY : undefined) ||
+    (isFreeAiBase() ? process.env.FREEAI_API_KEY : undefined)
   );
 }
 
@@ -77,7 +94,9 @@ function openAiKey(): string | undefined {
 export function resolveOpenAiModel(): string {
   const explicit = (process.env.LLM_MODEL || "").trim();
   if (explicit) return explicit;
-  return isOpenRouterBase() ? OPENROUTER_DEFAULT_FREE_MODEL : "gpt-4o-mini";
+  if (isOpenRouterBase()) return OPENROUTER_DEFAULT_FREE_MODEL;
+  if (isFreeAiBase()) return FREEAI_DEFAULT_MODEL;
+  return "gpt-4o-mini";
 }
 
 function anthropicModel(): string {
@@ -144,6 +163,7 @@ export async function probeZai(): Promise<boolean> {
  *   LLM_FALLBACK_MODELS=none                       -> primary only
  *   LLM_FALLBACK_MODELS=model-a,model-b            -> exactly those, in order
  *   unset + OpenRouter base URL                    -> OPENROUTER_DEFAULT_FREE_FALLBACKS
+ *   unset + FreeAI base URL                        -> FREEAI_DEFAULT_FALLBACKS
  *   unset + other endpoints                        -> primary only
  */
 export function openAiModelCandidates(): string[] {
@@ -156,7 +176,11 @@ export function openAiModelCandidates(): string[] {
         ? []
         : raw.split(",").map((s) => s.trim()).filter(Boolean);
   } else {
-    fallbacks = isOpenRouterBase() ? [...OPENROUTER_DEFAULT_FREE_FALLBACKS] : [];
+    fallbacks = isOpenRouterBase()
+      ? [...OPENROUTER_DEFAULT_FREE_FALLBACKS]
+      : isFreeAiBase()
+        ? [...FREEAI_DEFAULT_FALLBACKS]
+        : [];
   }
   return [...new Set([primary, ...fallbacks])].filter(Boolean);
 }
