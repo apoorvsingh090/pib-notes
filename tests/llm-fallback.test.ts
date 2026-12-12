@@ -2,6 +2,7 @@ import { describe, it, expect } from "vitest";
 import {
   withModelFallback,
   openAiModelCandidates,
+  iterateOpenAiStream,
   OPENROUTER_DEFAULT_FREE_MODEL,
   OPENROUTER_DEFAULT_FREE_FALLBACKS,
   FREEAI_DEFAULT_MODEL,
@@ -120,6 +121,57 @@ describe("openAiModelCandidates", () => {
         expect(openAiModelCandidates()).toEqual(["some/model:free", "a/free", "b/free"]);
       }
     );
+  });
+});
+
+function streamFrom(chunks: string[]): ReadableStream<Uint8Array> {
+  const enc = new TextEncoder();
+  return new ReadableStream({
+    start(controller) {
+      for (const c of chunks) controller.enqueue(enc.encode(c));
+      controller.close();
+    },
+  });
+}
+
+describe("iterateOpenAiStream", () => {
+  it("reads standard SSE delta content", async () => {
+    const body = streamFrom([
+      'data: {"choices":[{"delta":{"content":"Hello "}}]}\n\n',
+      'data: {"choices":[{"delta":{"content":"world"}}]}\n\n',
+      "data: [DONE]\n\n",
+    ]);
+    expect(await collect(iterateOpenAiStream(body))).toEqual(["Hello ", "world"]);
+  });
+
+  it("reads bare NDJSON lines without data: prefixes", async () => {
+    const body = streamFrom([
+      '{"choices":[{"delta":{"content":"abc"}}]}\n',
+      '{"choices":[{"delta":{"content":"def"}}]}\n',
+    ]);
+    expect(await collect(iterateOpenAiStream(body))).toEqual(["abc", "def"]);
+  });
+
+  it("joins array-shaped delta content parts", async () => {
+    const body = streamFrom([
+      'data: {"choices":[{"delta":{"content":[{"type":"text","text":"hi "},{"type":"text","text":"there"}]}}]}\n\n',
+    ]);
+    expect(await collect(iterateOpenAiStream(body))).toEqual(["hi there"]);
+  });
+
+  it("emits a final cumulative message when no deltas were streamed", async () => {
+    const body = streamFrom([
+      '{"choices":[{"message":{"role":"assistant","content":"full answer here"}}]}\n',
+    ]);
+    expect(await collect(iterateOpenAiStream(body))).toEqual(["full answer here"]);
+  });
+
+  it("ignores reasoning-only deltas and yields real content", async () => {
+    const body = streamFrom([
+      'data: {"choices":[{"delta":{"reasoning_content":"thinking..."}}]}\n\n',
+      'data: {"choices":[{"delta":{"content":"Real answer"}}]}\n\n',
+    ]);
+    expect(await collect(iterateOpenAiStream(body))).toEqual(["Real answer"]);
   });
 });
 

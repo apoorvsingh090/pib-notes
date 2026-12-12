@@ -105,16 +105,15 @@ function anthropicModel(): string {
 
 /**
  * Output-token cap: protects free quotas / spend. Default 700 (~500 words),
- * but 2000 on FreeAI — its Auto routes may front-load reasoning tokens, and
- * a 700 cap can be consumed before any visible content is emitted
- * (observed as empty streams from auto/chat:free). Explicit
- * LLM_MAX_TOKENS always wins (clamped 128–2000; raise the clamp here first
- * if you set it higher).
+ * but 4000 on FreeAI — its Auto routes may front-load reasoning tokens, and
+ * smaller caps were observed being consumed before any visible content was
+ * emitted (empty streams from auto/chat:free). Explicit LLM_MAX_TOKENS
+ * always wins (clamped 128–8000).
  */
 export function maxOutputTokens(): number {
   const n = parseInt(process.env.LLM_MAX_TOKENS || "", 10);
-  if (Number.isFinite(n)) return Math.min(2000, Math.max(128, n));
-  return isFreeAiBase() ? 2000 : 700;
+  if (Number.isFinite(n)) return Math.min(8000, Math.max(128, n));
+  return isFreeAiBase() ? 4000 : 700;
 }
 
 type Provider = "openai" | "anthropic" | "zai" | "none";
@@ -221,6 +220,96 @@ export async function* withModelFallback(
     : new Error(`all models returned empty responses (${models.join(", ")})`);
 }
 
+function contentToText(content: unknown): string {
+  if (typeof content === "string") return content;
+  if (Array.isArray(content)) {
+    return content
+      .map((p) =>
+        typeof p === "string" ? p : typeof (p as { text?: unknown })?.text === "string"
+          ? String((p as { text: string }).text)
+          : "",
+      )
+      .join("");
+  }
+  return "";
+}
+
+/**
+ * Tolerant OpenAI-compatible stream reader. Handles standard SSE `data:`
+ * lines, bare NDJSON lines, array-shaped delta content, and providers that
+ * only send a cumulative final `message` (or a single non-streamed JSON
+ * body whose line is that message). Reasoning-only deltas
+ * (`reasoning_content`/`reasoning`) are ignored — never yielded as answer.
+ */
+export async function* iterateOpenAiStream(
+  body: ReadableStream<Uint8Array>,
+): AsyncIterable<string> {
+  const reader = body.getReader();
+  const decoder = new TextDecoder();
+  let buf = "";
+  let yieldedText = "";
+  let finalMessage = "";
+
+  const textsFromLine = (line: string): string[] => {
+    const trimmed = line.trim();
+    if (!trimmed) return [];
+    const payload = trimmed.startsWith("data:") ? trimmed.slice(5).trim() : trimmed;
+    if (!payload || payload === "[DONE]") return [];
+    let json: unknown;
+    try {
+      json = JSON.parse(payload);
+    } catch {
+      return [];
+    }
+    const ch = (json as { choices?: unknown[] })?.choices?.[0] as
+      | { delta?: { content?: unknown }; message?: { content?: unknown } }
+      | undefined;
+    if (!ch) return [];
+    if (ch.message && ch.message.content != null) {
+      finalMessage = contentToText(ch.message.content);
+    }
+    if (ch.delta && ch.delta.content != null) return [contentToText(ch.delta.content)];
+    return [];
+  };
+
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buf += decoder.decode(value, { stream: true });
+      const lines = buf.split("\n");
+      buf = lines.pop() || "";
+      for (const line of lines) {
+        for (const text of textsFromLine(line)) {
+          if (text) {
+            yieldedText += text;
+            yield text;
+          }
+        }
+      }
+    }
+    buf += decoder.decode();
+    for (const text of textsFromLine(buf)) {
+      if (text) {
+        yieldedText += text;
+        yield text;
+      }
+    }
+  } finally {
+    try {
+      reader.releaseLock();
+    } catch {
+      /* already released */
+    }
+  }
+  // Providers that only send a cumulative final message (or a single
+  // non-streamed JSON body): emit whatever wasn't already streamed.
+  if (finalMessage && finalMessage !== yieldedText) {
+    if (!yieldedText) yield finalMessage;
+    else if (finalMessage.startsWith(yieldedText)) yield finalMessage.slice(yieldedText.length);
+  }
+}
+
 async function* openaiDeltas(
   messages: LlmMessage[],
   model: string = resolveOpenAiModel()
@@ -253,7 +342,7 @@ async function* openaiDeltas(
     const detail = await res.text().catch(() => "");
     throw new Error(`LLM endpoint ${res.status}: ${detail.slice(0, 200)}`);
   }
-  yield* sseDeltas(res.body, (json) => json?.choices?.[0]?.delta?.content ?? "");
+  yield* iterateOpenAiStream(res.body);
 }
 
 /* ------------------------------------------------------------------ */
