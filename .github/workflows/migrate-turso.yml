@@ -37,4 +37,4 @@ jobs:
         env:
           TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
           TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
-        run: node scripts/migrate-to-turso.mjs --resume
+        run: node scripts/migrate-to-turso.mjs

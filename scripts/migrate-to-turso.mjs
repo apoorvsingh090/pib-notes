@@ -8,11 +8,15 @@
  *
  * Default mode is destructive: existing rows on the remote are deleted
  * first, then re-inserted in batches (rowids preserved). With --resume
- * (used by the CI workflow) nothing is deleted up front: rows already
- * present are replaced idempotently, copying continues after the highest
- * id already on the remote, and rows beyond the local maxima are pruned
- * at the end — so a failed run can be re-run cheaply. Transient Turso 5xx
- * errors are retried with exponential backoff per batch.
+ * nothing is deleted up front: rows already present are replaced
+ * idempotently, copying continues after the highest id already on the
+ * remote, and rows beyond the local maxima are pruned at the end.
+ * WARNING: --resume is only safe when the local corpus is unchanged since
+ * the last successful copy. The rolling 3-year window shifts passage ids
+ * whenever it slides (daily), which breaks resume alignment — the CI
+ * workflows therefore always run a full copy. Use --resume only to recover
+ * a copy that died mid-run against the same local build. Transient Turso
+ * 5xx errors are retried with exponential backoff per batch.
  *
  * In CI this runs via .github/workflows/migrate-turso.yml (manual trigger),
  * which builds corpus.db on the runner and calls this script.

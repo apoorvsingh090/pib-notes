@@ -189,7 +189,8 @@ trigger):
    (not the wall clock), so rebuilds from the same archive stay
    byte-identical and CI's determinism check keeps passing; releases older
    than the window leave the index as the window slides.
-3. The index is migrated to Turso (`--resume` — only new rows travel) and
+3. The index is migrated to Turso with a full recopy (~15 min; resume-by-id
+   is unsafe here because the sliding window shifts passage ids) and
    the harvested data (`data/pib/`, `stats.json`, `notes.json`) is
    committed back to `main` by the bot. If nothing changed, nothing is
    committed or migrated.
@@ -202,7 +203,7 @@ time: **Actions → Self-update PIB corpus → Run workflow** (optionally with
 
 Note: the harvester talks to pib.gov.in from the runner. If PIB ever
 blocks GitHub-hosted IPs, run the same `pipeline/update.py` +
-`scripts/migrate-to-turso.mjs --resume` sequence on a VPS cron instead —
+`scripts/migrate-to-turso.mjs` sequence on a VPS cron instead —
 nothing else changes.
 
 ## Repo layout

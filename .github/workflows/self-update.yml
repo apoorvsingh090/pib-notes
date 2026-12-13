@@ -79,7 +79,10 @@ jobs:
         env:
           TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
           TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
-        run: node scripts/migrate-to-turso.mjs --resume
+        # Full recopy (no --resume): the rolling 3-year window shifts passage
+        # ids whenever it slides, so resuming by max-id strands stale rows
+        # and skips new passages. ~15 min inside the 60-min job timeout.
+        run: node scripts/migrate-to-turso.mjs
 
       - name: Commit harvested data
         if: steps.changes.outputs.has_changes == 'true'
