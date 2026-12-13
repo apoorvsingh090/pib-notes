@@ -1,12 +1,12 @@
 {
-  "digest": "d5f4ba21d80581c97f92f1c01dd41a10620d12c7de83b54da1e9a71d536f4329",
-  "earliest": "2023-12-11",
-  "latest": "2026-12-11",
+  "digest": "89ad5a51df92bb20f3150d110474120badb2f05b5fef2e71ad665a59ca351ee0",
+  "earliest": "2023-12-13",
+  "latest": "2026-12-13",
   "ministries": 81,
-  "passages": 94456,
+  "passages": 94345,
   "per_month": {
     "": 304,
-    "2023-12": 1051,
+    "2023-12": 887,
     "2024-01": 1039,
     "2024-02": 1427,
     "2024-03": 823,
@@ -42,59 +42,59 @@
     "2026-09": 1408,
     "2026-10": 1595,
     "2026-11": 1202,
-    "2026-12": 454
+    "2026-12": 537
   },
-  "releases": 47019,
+  "releases": 46938,
   "schema": "pib-corpus/1",
   "top_ministries": [
     [
       "Prime Minister's Office",
-      5291
+      5287
     ],
     [
       "Ministry of Defence",
-      2979
+      2982
     ],
     [
       "Ministry of Science & Technology",
-      1772
+      1776
     ],
     [
       "Ministry of Commerce & Industry",
-      1493
+      1495
     ],
     [
       "Ministry of Finance",
-      1411
+      1413
     ],
     [
       "Ministry of Home Affairs",
-      1367
+      1361
     ],
     [
       "Ministry of Communications",
-      1257
+      1258
     ],
     [
       "Ministry of Agriculture &\nFarmers Welfare",
-      1228
+      1221
     ],
     [
       "Ministry of Social Justice & Empowerment",
-      1064
+      1066
     ],
     [
       "Ministry of Personnel, Public Grievances & Pensions",
-      1031
+      1029
     ],
     [
       "Ministry of Health and Family Welfare",
-      1030
+      1025
     ],
     [
       "Ministry of Culture",
-      923
+      919
     ]
   ],
-  "words": 25513224
+  "words": 25486527
 }
