@@ -2,6 +2,14 @@
  "categories": {
   "agreements_mous": [
    {
+    "date": "2026-12-14",
+    "fact": "Referring to the recent MoU signed between APEDA and NABARD and their joint role in BHARATI Phase II, he emphasised that the collaboration would further strengthen and facilitate export orientation at cluster and farm levels, enabling FPOs and FPCs to access global markets.",
+    "ministry": "Ministry of Commerce & Industry",
+    "prid": "2349607",
+    "title": "APEDA Launches BHARATI Phase II to Strengthen Export Readiness of Farmer Producer Organisations and Farmer Producer Companies",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349607"
+   },
+   {
     "date": "2026-12-13",
     "fact": "They welcomed the renewed momentum in bilateral relations, in particular the conclusion of negotiations on the India-Canada Comprehensive Economic Partnership Agreement (CEPA).",
     "ministry": "Prime Minister's Office",
@@ -4792,17 +4800,17 @@
     "prid": "2217881",
     "title": "Year End Review 2025 : Ministry of Skill Development and Entrepreneurship",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2217881"
-   },
-   {
-    "date": "2026-01-23",
-    "fact": "A Memorandum of Understanding (MoU) was signed between Jawaharlal Nehru Centre for Advanced Scientific Research (JNCASR), an autonomous institute of the Department of Science and Technology (DST) and Dreamfly Innovations Pvt.",
-    "ministry": "Ministry of Science & Technology",
-    "prid": "2217710",
-    "title": "DST Institute partners with Industry for translating research on,” Smarter Cooling of Aviation Batteries”",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2217710"
    }
   ],
   "appointments": [
+   {
+    "date": "2026-12-14",
+    "fact": "On elevation to the rank of Vice Admiral on August 29, 2024, he was appointed as the Commandant Indian Naval Academy.",
+    "ministry": "Ministry of Defence",
+    "prid": "2349406",
+    "title": "Vice Admiral CR Praveen Nair takes over as Commandant, National Defence College, New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349406"
+   },
    {
     "date": "2026-11-27",
     "fact": "With the formation of the First Lok Sabha in 1952, he was unanimously elected as its Speaker on 15 May 1952, a responsibility he fulfilled with distinction until his demise on 27 February 1956.",
@@ -7250,25 +7258,33 @@
     "prid": "1986152",
     "title": "PM congratulates Excellency Donald Tusk on being elected as Prime Minister of Poland",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1986152"
-   },
-   {
-    "date": "2023-12-13",
-    "fact": "If found fit, she is appointed to the post kept reserved for and allowed the benefit of seniority in accordance with the norms.",
-    "ministry": "Ministry of Home Affairs",
-    "prid": "1985866",
-    "title": "WOMEN REPRESENTATION IN POLICE FORCES",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1985866"
-   },
-   {
-    "date": "2023-12-13",
-    "fact": "In the 2019 Lok Sabha election for the first time in the country since independence, 81 women were elected as Members of Lok Sabha.",
-    "ministry": "Ministry of Women and Child Development",
-    "prid": "1985787",
-    "title": "SCHEMES FOR FOSTERING FEMALE PARTICIPATION IN VARIOUS PROFESSIONS",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1985787"
    }
   ],
   "awards_honours": [
+   {
+    "date": "2026-12-14",
+    "fact": "The Vice President presented the National Awards to the winners of both categories",
+    "ministry": "Ministry of Power",
+    "prid": "2349525",
+    "title": "Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349525"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Radhakrishnan, today attended the National Energy Conservation Day celebrations at Vigyan Bhawan, New Delhi, and presented the National Energy Conservation Awards in recognition of outstanding contributions towards promoting energy efficiency and conservation.",
+    "ministry": "Vice President's Secretariat",
+    "prid": "2349460",
+    "title": "Vice-President calls for making energy conservation a people’s movement; presents National Energy Conservation Awards",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349460"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Eric Robert on being jointly conferred the Association of Asia Pacific Physical Societies- Division of Plasma Physics (AAPPS-DPP) 2026 Plasma Innovation Prize for their contributions to plasma science and technology.",
+    "ministry": "Ministry of Science & Technology",
+    "prid": "2349377",
+    "title": "Technology-Driven Exploration of Northeast's Vast Agricultural and Food Resources Can Open New Avenues for Growth: Dr. Jitendra Singh",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349377"
+   },
    {
     "date": "2026-12-12",
     "fact": "Verma was honoured with the Padma Bhushan for his outstanding services.",
@@ -12044,33 +12060,81 @@
     "prid": "2073609",
     "title": "English rendering of PM's speech during Janjatiya Gaurav Divas programme in Jamui, Bihar",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073609"
-   },
-   {
-    "date": "2024-11-15",
-    "fact": "Highlighting the efforts undertaken to preserve the tribal heritage by the Government, Shri Modi remarked that many tribal artists were conferred with Padma awards.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2073608",
-    "title": "Prime Minister Shri Narendra Modi marks the commencement of 150th Birth Anniversary Year celebration of Bhagwan Birsa Munda on the occasion of Janjatiya Gaurav Divas",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073608"
-   },
-   {
-    "date": "2024-11-14",
-    "fact": "About 100 people from the tribal communities have been honoured with Padma Vibhushan, Padma Bhushan and Padma Shri awards during the last 10 years.",
-    "ministry": "President's Secretariat",
-    "prid": "2073486",
-    "title": "MESSAGE OF THE HON’BLE PRESIDENT OF INDIA SMT. DROUPADI MURMU ON THE EVE OF THE BIRTH ANNIVERSARY OF BHAGWAN BIRSA MUNDA",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073486"
-   },
-   {
-    "date": "2024-11-12",
-    "fact": "The winner of the ICFT-UNESCO Gandhi Medal will be announced at the closing ceremony of IFFI 2024 in Goa, where the award recipient will be honored with a certificate and the iconic Gandhi Medal.",
-    "ministry": "Ministry of Information & Broadcasting",
-    "prid": "2072716",
-    "title": "Reliving Mahatma Gandhi’s Message of peace and non-violence : Ten Films to compete for the prestigious ICFT-UNESCO Gandhi Medal at 55th IFFI",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2072716"
    }
   ],
   "big_figures": [
+   {
+    "date": "2026-12-14",
+    "fact": "As per the figures reported on 14th December 2026, the Abhiyaan has reached over 36.31 Crore people, including 14.58 Crore youth and 11.54 Crore women.",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "prid": "2349587",
+    "title": "Nationwide ‘Nasha Mukt Bharat Quiz’ Crosses 19,000 Participants; MoSJE Encourages Wider Citizen Participation Towards Building a Drug-Free India",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349587"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Mansukh Mandaviya, hosted a celebratory event in New Delhi today to commemorate India's achievement of bringing over 50 crore citizens out of poverty and recognise the contribution of youth and key stakeholders towards the country's development journey.",
+    "ministry": "Ministry of Youth Affairs and Sports",
+    "prid": "2349572",
+    "title": "Ministry of Youth Affairs and Sports celebrates India's achievement of bringing over 50 crore citizens out of poverty",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349572"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "The Institute has recorded over 41.62 lakh OPD consultations and more than 1.04 lakh inpatient admissions since the commencement of hospital services.",
+    "ministry": "Ministry of Health and Family Welfare",
+    "prid": "2349562",
+    "title": "Union Health Minister Shri J.P. Nadda Reviews Progress of AIIMS Mangalagiri; Emphasises Strengthening of Patient-Centric Healthcare Services and Institutional Capacity",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349562"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "It is to mention that since the introduction of SASCI in 2020-21, the Union Government has extended more than ₹6.12 lakh crore to States and Union Territories (UTs) with Legislature in the form of 50-year interest-free loans.",
+    "ministry": "Ministry of Finance",
+    "prid": "2349542",
+    "title": "Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chairs Pre-Budget Consultation meeting with States and UTs (with Legislature), in New Delhi, today",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349542"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "He further highlighted the importance of the ADEETIE Scheme, stating that MSMEs are the backbone of our economy, and the Ministry of Power has a dedicated scheme for them: ADEETIE, launched on 15 July 2025 with an outlay of ₹1,000 crore.",
+    "ministry": "Ministry of Power",
+    "prid": "2349525",
+    "title": "Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349525"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Achievements of ABDM ( As on 30th November 2026):\n- More than 98 crore ABHAs have been created.",
+    "ministry": "Ministry of Health and Family Welfare",
+    "prid": "2349453",
+    "title": "Initiatives & Achievements – 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349453"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Shri Chouhan stated that the Central Government had provided more than ₹8.40 lakh crore in assistance to Punjab over the past 12 years, including ₹7.24 lakh crore towards the procurement of paddy and wheat at Minimum Support Price (MSP).",
+    "ministry": "Ministry of Rural Development",
+    "prid": "2349425",
+    "title": "Central Government Committed to Providing a Pucca House to Every Eligible Poor Family in Punjab: Union Minister Shri Shivraj Singh Chouhan",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349425"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "The value of supplies increased from ₹2,149 crore in FY 2021-22 to ₹3,309 crore in FY 2025-26.",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "prid": "2349309",
+    "title": "NSIC Strengthens MSME competitiveness through input Material Support Scheme",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349309"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Pemmasani also visited the newly constructed Children and Adolescent Library & Digital Infrastructure Centre in Mawlein Mawkhan, sanctioned at an estimated cost of ₹17.19 lakh (with ₹13.75 lakh disbursed across two instalments).",
+    "ministry": "Ministry of Rural Development",
+    "prid": "2349219",
+    "title": "Union MoS Dr. Pemmasani Chandra Sekhar Reviews Grassroots Implementation of Flagship Rural Development Schemes During Two-Day Meghalaya Visit",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349219"
+   },
    {
     "date": "2026-12-13",
     "fact": "It supports India and Canada’s ambition of expanding bilateral trade to CAD 70 billion / ₹4.65 lakh crore by 2030 .",
@@ -16798,78 +16862,6 @@
     "prid": "2328288",
     "title": "Prime Minister Shri Narendra Modi boosts morale of artisans by highlighting achievements of the Khadi and Village Industries sector in his ‘Mann Ki Baat’ programme",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328288"
-   },
-   {
-    "date": "2026-10-25",
-    "fact": "The winning teams competed for prizes worth ₹1.5 lakh, along with opportunities to enter NIFTEM-K’s Startup Incubation Programme.",
-    "ministry": "Ministry of Food Processing Industries",
-    "prid": "2328253",
-    "title": "NIFTEM-K Hosts India’s First AI × Food Tech Hackathon, ‘Hack the Fork’",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328253"
-   },
-   {
-    "date": "2026-10-25",
-    "fact": "He highlighted that expressways are now connecting small towns, institutions like AIIMS have expanded across numerous states, medical colleges are being opened in smaller towns, nearly 1.75 lakh Ayushman Arogya Mandirs have been established in villages, and digital connectivity is expanding across remote areas.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2328250",
-    "title": "Prime Minister Shri Narendra Modi inaugurates RBI’s newly established Data Centre and Cybersecurity Training Institute in Bhubaneswar, Odisha",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328250"
-   },
-   {
-    "date": "2026-10-25",
-    "fact": "Nearly 1.75 lakh Ayushman Arogya Mandirs have been established in villages.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2328234",
-    "title": "English rendering of PM’s address during inauguration of RBI facilities in Bhubaneswar, Odisha",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328234"
-   },
-   {
-    "date": "2026-10-25",
-    "fact": "The Authority has so far passed final orders against 12 entities, imposing cumulative penalties of ₹58 lakh for misleading advertisements and unfair trade practices relating to walkie-talkies.",
-    "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
-    "prid": "2328200",
-    "title": "CCPA Intensifies Action Against Misleading Advertisements and Non-Compliant Sale of Walkie-Talkies",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328200"
-   },
-   {
-    "date": "2026-10-25",
-    "fact": "The operation revealed ₹100 crore worth of hawala transactions, froze 1,424 bank accounts, attached properties worth ₹17.82 crore, seized 500 detonators and ₹12 lakh in cash, and led to the arrest of 18 people.",
-    "ministry": "Ministry of Home Affairs",
-    "prid": "2328181",
-    "title": "In a lethal blow against drugs by Modi Government, NCB launches ‘Operation Trident’, with 38 teams striking 38 locations simultaneously across Assam, Mizoram, and Manipur",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328181"
-   },
-   {
-    "date": "2026-10-25",
-    "fact": "Emphasising the scale of India’s ongoing demographic and urban transition, Shri Gauba noted that India’s population would continue to grow for several decades, stabilising at approximately 165 crore around 2060.",
-    "ministry": "NITI Aayog",
-    "prid": "2328168",
-    "title": "“We can’t run cities from state capitals”: Shri Rajiv Gauba, Member, NITI Aayog at 2nd National Urban Conclave, calls for empowered city governments to Unlock India’s Growth Potential",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328168"
-   },
-   {
-    "date": "2026-10-25",
-    "fact": "This time on Gandhi Jayanti, sales of the products of Khadi Gram Udyog exceeded ₹28 crore in a single day.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2328142",
-    "title": "English rendering of PM’s address in the 139th Episode of Mann Ki Baat on 25.10.2026",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328142"
-   },
-   {
-    "date": "2026-10-25",
-    "fact": "It has grown from 26 to 103 designated sites covering over 13.87 lakh hectares.",
-    "ministry": "PIB Backgrounder",
-    "prid": "2328132",
-    "title": "Ramsar Sites in India",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328132"
-   },
-   {
-    "date": "2026-10-24",
-    "fact": "1.04 crore of Access and Benefit-Sharing (ABS) amount among 27 State Biodiversity Boards (SBBs), two Union Territory Biodiversity Councils (UTBCs).",
-    "ministry": "Ministry of Environment, Forest and Climate Change",
-    "prid": "2328118",
-    "title": "Agricultural Biological Resources generate around ₹1.04 Crore in ABS Benefits for Biodiversity Initiatives across India",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2328118"
    }
   ],
   "cabinet_approvals": [
@@ -21676,6 +21668,62 @@
   ],
   "infrastructure": [
    {
+    "date": "2026-12-14",
+    "fact": "Shri Arjun Ram Meghwal, Minister of State (Independent Charge) for Law and Justice, Government of India, inaugurated the new premises of the India International Arbitration Centre (IIAC) at the 4th and 5th Floors, Tower A, World Trade Centre, Nauroji Nagar, New Delhi – 110029.",
+    "ministry": "Ministry of Law and Justice",
+    "prid": "2349568",
+    "title": "Shri Arjun Ram Meghwal inaugurates the new premises of the India International Arbitration Centre at World Trade Centre, Nauroji Nagar, New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349568"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Appreciating the progress made by AIIMS Mangalagiri in expanding its healthcare services, Shri Nadda noted that all 960 sanctioned hospital beds have been commissioned.",
+    "ministry": "Ministry of Health and Family Welfare",
+    "prid": "2349562",
+    "title": "Union Health Minister Shri J.P. Nadda Reviews Progress of AIIMS Mangalagiri; Emphasises Strengthening of Patient-Centric Healthcare Services and Institutional Capacity",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349562"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Inaugurating the programme, NHRC, India Chairperson, Justice V.",
+    "ministry": "National Human Rights Commission",
+    "prid": "2349486",
+    "title": "NHRC, India’s month-long in-person Winter Internship Programme - 2026 for postgraduate-level students begins in New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349486"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "The Sixth Foundation Training Programme (FTP-6), a four-week induction programme for newly recruited General Duty Medical Officers (GDMOs) of the Central Health Service (CHS) cadre, was inaugurated today at the National Institute of Health and Family Welfare (NIHFW), New Delhi.",
+    "ministry": "Ministry of Health and Family Welfare",
+    "prid": "2349477",
+    "title": "Sixth Foundation Training Programme for Newly Recruited Central Health Service Medical Officers Inaugurated at NIHFW, New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349477"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "The joint contingent comprising NCC Cadets and Gyalsups of Bhutan was flagged off by the Prime Minister of Bhutan Mr Tshering Tobgay from historic Centenary Park, Thimphu on December 12, 2026.",
+    "ministry": "Ministry of Defence",
+    "prid": "2349433",
+    "title": "NCC & Gyalsung launch maiden joint international cycling expedition to strengthen India-Bhutan friendship",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349433"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Commissioned into the Indian Navy on July 01, 1991, Vice Admiral Nair, a Surface Warfare Officer, specialises in communications and electronic warfare.",
+    "ministry": "Ministry of Defence",
+    "prid": "2349406",
+    "title": "Vice Admiral CR Praveen Nair takes over as Commandant, National Defence College, New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349406"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Headquarters Western Air Command inaugurated a four-day awareness capsule, ‘Vayu Vidwata 2026', on the theme 'Importance of Aerospace in India's Growth' on 14 December 2026.",
+    "ministry": "Ministry of Defence",
+    "prid": "2349378",
+    "title": "HQ WAC LAUNCHES ‘VAYU VIDWATA 2026’ TO HIGHLIGHT AEROSPACE’S ROLE IN NATION BUILDING",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349378"
+   },
+   {
     "date": "2026-12-13",
     "fact": "Union Minister of State for External Affairs and Textiles, Shri Pabitra Margherita, inaugurated the celebrations as the Chief Guest, with Smt.",
     "ministry": "Ministry of Textiles",
@@ -26418,62 +26466,6 @@
     "prid": "2304901",
     "title": "Raksha Rajya Mantri to inaugurate second Annual Trident Lecture of CENJOWS",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304901"
-   },
-   {
-    "date": "2026-08-30",
-    "fact": "Radhakrishnan today inaugurated the Aranmula Uthrittathi Vallamkali on the River Pamba, describing the festival as a glorious symbol of Keralam’s rich cultural heritage, devotion and timeless traditions.",
-    "ministry": "Vice President's Secretariat",
-    "prid": "2304691",
-    "title": "Vice President inaugurates Aranmula Uthrittathi Vallamkali, celebrates Keralam’s rich cultural heritage",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304691"
-   },
-   {
-    "date": "2026-08-30",
-    "fact": "Inaugurated the e-Bill System at Kartavya Bhawan in New Delhi today, strengthening digital governance and financial reforms.",
-    "ministry": "Ministry of Chemicals and Fertilizers :\nDepartment of Fertilizers",
-    "prid": "2304690",
-    "title": "Integrated Fertilizer Management System (iFMS) Enters a New Phase of Data-Driven Fertilizer Management",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304690"
-   },
-   {
-    "date": "2026-08-30",
-    "fact": "Padma Shree Gautam Gambhir, who flagged off the cycling ride, said, “This event, organised by the government for Fit India is an exceptional initiative.",
-    "ministry": "Ministry of Youth Affairs and Sports",
-    "prid": "2304633",
-    "title": "Union Minister Dr. Mansukh Mandaviya leads 88th Edition of Fit India Sundays on Cycle at BRICS Run & Ride 2026 in New Delhi",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304633"
-   },
-   {
-    "date": "2026-08-30",
-    "fact": "As part of the ‘One Nation, One Time’ initiative, a White Rabbit Technology-based Indian Standard Time Dissemination Demonstration Network was commissioned at the Regional Reference Standard Laboratory (RRSL), Bengaluru, in July 2026 .",
-    "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
-    "prid": "2304613",
-    "title": "Department of Consumer Affairs Notifies Legal Metrology (Indian Standard Time) Rules, 2026",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304613"
-   },
-   {
-    "date": "2026-08-29",
-    "fact": "India’s first high-tech Sports Training Centre for Divyangjan was inaugurated in Madhya Pradesh to provide elite coaching and systematic training support.",
-    "ministry": "Ministry of Personnel, Public Grievances & Pensions",
-    "prid": "2304539",
-    "title": "Empowering mother can enable early identification of disability in child: Dr Jitendra Singh",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304539"
-   },
-   {
-    "date": "2026-08-29",
-    "fact": "He was addressing the Founders’ Day Celebrations and inauguration of ‘Arivukoodam’ of the Kongu Vellalar Institute of Technology (KVIT) Trust at Perundurai, Erode, as the Chief Guest.",
-    "ministry": "Vice President's Secretariat",
-    "prid": "2304502",
-    "title": "Research, innovation and industry-academia collaboration key to India’s progress: Vice President",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304502"
-   },
-   {
-    "date": "2026-08-28",
-    "fact": "He will thereafter proceed to Pathanamthitta to inaugurate the Aranmula Water Festival 2026 .",
-    "ministry": "Vice President's Secretariat",
-    "prid": "2304323",
-    "title": "Vice President Shri C. P. Radhakrishnan to visit Tamil Nadu, Karnataka, Keralam and Lakshadweep from August 29–31",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304323"
    }
   ],
   "reports_indices": [
@@ -31280,6 +31272,38 @@
   ],
   "scheme_launches": [
    {
+    "date": "2026-12-14",
+    "fact": "Highlighting the progress of the ADEETIE Scheme, he stated the launched in the year 2025, the Assistance in Deploying Energy Efficient Technologies in Industries & Establishments (ADEETIE) Scheme is accelerating the adoption of energy-efficient technologies among MSMEs across 60 focused industrial clusters.",
+    "ministry": "Ministry of Power",
+    "prid": "2349525",
+    "title": "Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349525"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Continuing this initiative, the 7 th National Water Awards, 2025, were launched on 29 June 2026 through the Ministry of Home Affairs' Rashtriya Puraskar Portal.",
+    "ministry": "Ministry of Jal Shakti",
+    "prid": "2349455",
+    "title": "Winners for 7th National Water Awards declared today",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349455"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "Launched on 23 September 2018, the scheme envisions achieving Universal Health Coverage (UHC), in line with Sustainable Development Goal (SDG) 3.8.",
+    "ministry": "Ministry of Health and Family Welfare",
+    "prid": "2349453",
+    "title": "Initiatives & Achievements – 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349453"
+   },
+   {
+    "date": "2026-12-14",
+    "fact": "A special initiative would be launched under the Mission for Integrated Development of Horticulture (MIDH) to restore kinnow and other fruit orchards destroyed by waterlogging.",
+    "ministry": "Ministry of Rural Development",
+    "prid": "2349425",
+    "title": "Central Government Committed to Providing a Pucca House to Every Eligible Poor Family in Punjab: Union Minister Shri Shivraj Singh Chouhan",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349425"
+   },
+   {
     "date": "2026-12-13",
     "fact": "Launched in 2023, PG-STAR is a flagship initiative of CCRAS designed to promote quality research among postgraduate Ayurveda scholars.",
     "ministry": "AYUSH",
@@ -36046,38 +36070,6 @@
     "prid": "2246085",
     "title": "PLI Schemes attract over ₹2.16 lakh crore investment, drive ₹20.41 lakh crore production and generate 14.39 lakh jobs",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246085"
-   },
-   {
-    "date": "2026-03-27",
-    "fact": "The Government launched the Pradhan Mantri Bhartiya Janaushadhi Pariyojana scheme to make quality generic medicines available at affordable prices to all.",
-    "ministry": "Ministry of Chemicals and Fertilizers :\nDepartment of Pharmaceuticals",
-    "prid": "2246069",
-    "title": "Supply of Generic Medicines",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246069"
-   },
-   {
-    "date": "2026-03-27",
-    "fact": "The Government launched the Pradhan Mantri Bhartiya Janaushadhi Pariyojana scheme to make quality generic medicines available at affordable prices to all.",
-    "ministry": "Ministry of Chemicals and Fertilizers :\nDepartment of Pharmaceuticals",
-    "prid": "2246064",
-    "title": "Ayush Formulations in PMBJP",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246064"
-   },
-   {
-    "date": "2026-03-27",
-    "fact": "The Government has launched the PLI Scheme for promotion of domestic manufacturing of critical Key Starting Materials (KSMs) / Drug Intermediates (DIs) and Active Pharmaceutical Ingredients (APIs) in India (also known as the PLI Scheme for Bulk Drugs) to promote the establishment of new pharmaceutical industrial units.",
-    "ministry": "Ministry of Chemicals and Fertilizers :\nDepartment of Pharmaceuticals",
-    "prid": "2246061",
-    "title": "Establishment of Pharmaceutical Industry",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246061"
-   },
-   {
-    "date": "2026-03-27",
-    "fact": "Department of Fertilizers (DoF) in collaboration with fertiliser companies, has launched Maha Abhiyan to promote the adoption of Nano DAP across all 15 Agro-climatic zones of the country through consultations & field-level demonstrations.",
-    "ministry": "Ministry of Chemicals and Fertilizers :\nDepartment of Fertilizers",
-    "prid": "2246007",
-    "title": "PM-PRANAM Launched to Promote Sustainable Fertilizer Use and Restore Soil Health Across States",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246007"
    }
   ]
  },
