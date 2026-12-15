@@ -62,6 +62,43 @@ describe("withModelFallback", () => {
     ).rejects.toThrow("all models returned empty responses (a, b)");
   });
 
+  it("times out a hung candidate before first token and falls through", async () => {
+    const saved = process.env.LLM_TOKEN_TIMEOUT_MS;
+    process.env.LLM_TOKEN_TIMEOUT_MS = "50";
+    try {
+      async function* hang(): AsyncIterable<string> {
+        await new Promise(() => {});
+        yield "never";
+      }
+      const out = await collect(
+        withModelFallback(["hang", "ok"], (m) => (m === "hang" ? hang() : yields("recovered"))),
+      );
+      expect(out).toEqual(["recovered"]);
+    } finally {
+      if (saved === undefined) delete process.env.LLM_TOKEN_TIMEOUT_MS;
+      else process.env.LLM_TOKEN_TIMEOUT_MS = saved;
+    }
+  });
+
+  it("propagates a mid-stream token timeout after tokens were yielded", async () => {
+    const saved = process.env.LLM_TOKEN_TIMEOUT_MS;
+    process.env.LLM_TOKEN_TIMEOUT_MS = "50";
+    try {
+      async function* partialHang(): AsyncIterable<string> {
+        yield "first";
+        await new Promise(() => {});
+        yield "never";
+      }
+      // env value 50 is clamped to the 1000ms minimum in tokenTimeoutMs()
+      await expect(collect(withModelFallback(["a"], () => partialHang()))).rejects.toThrow(
+        /no token within \d+ms/,
+      );
+    } finally {
+      if (saved === undefined) delete process.env.LLM_TOKEN_TIMEOUT_MS;
+      else process.env.LLM_TOKEN_TIMEOUT_MS = saved;
+    }
+  });
+
   it("throws the last error when every candidate fails", async () => {
     await expect(
       collect(withModelFallback(["a", "b"], (m) => fails(`boom-${m}`)))

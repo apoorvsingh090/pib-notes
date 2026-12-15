@@ -116,6 +116,20 @@ export function maxOutputTokens(): number {
   return isFreeAiBase() ? 4000 : 700;
 }
 
+/**
+ * Per-token deadline (ms) for LLM streams: if a candidate produces no token
+ * within this window — first token or between tokens — it is aborted and
+ * the next candidate (or the caller's retrieval-only fallback) takes over.
+ * Without this, a hung/slow reasoning route can hold the request until the
+ * platform function timeout kills it mid-stream with no answer at all.
+ * Default 30000, clamped 1000–120000. Env: LLM_TOKEN_TIMEOUT_MS.
+ */
+export function tokenTimeoutMs(): number {
+  const n = parseInt(process.env.LLM_TOKEN_TIMEOUT_MS || "", 10);
+  if (!Number.isFinite(n)) return 30000;
+  return Math.min(120000, Math.max(1000, n));
+}
+
 type Provider = "openai" | "anthropic" | "zai" | "none";
 
 export function resolveProvider(): { provider: Provider; model: string; configured: boolean } {
@@ -191,28 +205,67 @@ export function openAiModelCandidates(): string[] {
   return [...new Set([primary, ...fallbacks])].filter(Boolean);
 }
 
+const TOKEN_TIMEOUT = Symbol("token-timeout");
+
+async function nextWithTimeout(
+  it: AsyncIterator<string>,
+  ms: number,
+  controller: AbortController,
+): Promise<IteratorResult<string>> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const timeout = new Promise<typeof TOKEN_TIMEOUT>((resolve) => {
+    timer = setTimeout(() => resolve(TOKEN_TIMEOUT), ms);
+  });
+  try {
+    const step = await Promise.race([it.next(), timeout]);
+    if (step === TOKEN_TIMEOUT) {
+      controller.abort();
+      throw new Error(`no token within ${ms}ms`);
+    }
+    return step;
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+
 /**
- * Yield from the first model that produces output. A model that throws or
- * finishes empty before yielding anything is skipped in favour of the next
- * candidate; an error mid-stream (after tokens) propagates to the caller.
+ * Yield from the first model that produces output. A model that throws,
+ * finishes empty, or produces no token within tokenTimeoutMs() before
+ * yielding anything is aborted and skipped in favour of the next
+ * candidate; a timeout/error mid-stream (after tokens) propagates.
  */
 export async function* withModelFallback(
   models: string[],
-  make: (model: string) => AsyncIterable<string>
+  make: (model: string, signal: AbortSignal) => AsyncIterable<string>
 ): AsyncIterable<string> {
   let lastError: unknown;
   for (const model of models) {
+    const controller = new AbortController();
+    const it = make(model, controller.signal)[Symbol.asyncIterator]();
     let produced = false;
     try {
-      for await (const delta of make(model)) {
-        produced = true;
-        yield delta;
+      for (;;) {
+        const step = await nextWithTimeout(it, tokenTimeoutMs(), controller);
+        if (step.done) break;
+        if (step.value) {
+          produced = true;
+          yield step.value;
+        }
       }
       if (produced) return;
       // Empty stream: fall through to the next candidate.
     } catch (err) {
-      if (produced) throw err;
+      if (produced) {
+        controller.abort();
+        throw err;
+      }
       lastError = err;
+    } finally {
+      if (!produced) {
+        controller.abort();
+        // Best-effort upstream cleanup; don't block fallback on it.
+        void it.return?.().catch(() => {});
+      }
     }
   }
   throw lastError instanceof Error
@@ -312,7 +365,8 @@ export async function* iterateOpenAiStream(
 
 async function* openaiDeltas(
   messages: LlmMessage[],
-  model: string = resolveOpenAiModel()
+  model: string = resolveOpenAiModel(),
+  signal?: AbortSignal
 ): AsyncIterable<string> {
   const base = openAiBase();
   const headers: Record<string, string> = {
@@ -330,6 +384,7 @@ async function* openaiDeltas(
   const res = await fetch(`${base}/chat/completions`, {
     method: "POST",
     headers,
+    signal,
     body: JSON.stringify({
       model,
       messages,
@@ -497,7 +552,9 @@ export async function createLlmStream(messages: LlmMessage[]): Promise<LlmStream
     return {
       provider,
       model,
-      deltas: withModelFallback(openAiModelCandidates(), (m) => openaiDeltas(messages, m)),
+      deltas: withModelFallback(openAiModelCandidates(), (m, signal) =>
+        openaiDeltas(messages, m, signal),
+      ),
     };
   }
   if (provider === "anthropic") {
