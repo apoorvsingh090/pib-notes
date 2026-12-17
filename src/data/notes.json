@@ -2,6 +2,22 @@
  "categories": {
   "agreements_mous": [
    {
+    "date": "2026-12-17",
+    "fact": "The leaders also noted the progress in implementing the India-EU Security and Defence Partnership signed in January 2026, including the setting up of the industry-led India-EU Defence Industry Forum.",
+    "ministry": "Prime Minister's Office",
+    "prid": "2350736",
+    "title": "Joint Press Release following the India-EU Leaders' Meeting",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350736"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "The leaders agreed to accelerate the clean energy transition under the renewed MoU on Renewable Energy Cooperation between India and Belgium, and welcomed deeper cooperation in renewable energy, including offshore wind, energy storage technologies and hydrogen.",
+    "ministry": "Prime Minister's Office",
+    "prid": "2350578",
+    "title": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350578"
+   },
+   {
     "date": "2026-12-16",
     "fact": "On 25 November 2026, the Department signed an agreement with NABARD for management and technical support of the Interest Subvention Scheme and WEAF;",
     "ministry": "Ministry of Rural Development",
@@ -4784,22 +4800,6 @@
     "prid": "2219213",
     "title": "AYUSHEXCIL and Zepto to sign MoU for promoting online access to authentic Ayush products tomorrow in New Delhi",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219213"
-   },
-   {
-    "date": "2026-01-27",
-    "fact": "The Department of Posts (DoP), Ministry of Communications, Government of India, signed an agreement with Stock Holding Services Limited (SSL) on 27 January 2026 at Dak Bhawan, New Delhi, to promote access to regulated capital market services for citizens across the country.",
-    "ministry": "Ministry of Communications",
-    "prid": "2219177",
-    "title": "Department of Posts signs Agreement with Stock Holding Services Limited to Promote Access to Capital Market Services",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219177"
-   },
-   {
-    "date": "2026-01-27",
-    "fact": "He noted that just yesterday, a significant agreement was signed between India and the European Union, which people across the world are calling the “mother of all deals.” Shri Modi emphasized that this agreement brings immense opportunities for India’s 140 crore people and millions across European nations.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2218984",
-    "title": "Prime Minister Shri Narendra Modi addresses the inaugural ceremony of India Energy Week 2026 via video conferencing",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2218984"
    }
   ],
   "appointments": [
@@ -7237,6 +7237,14 @@
    }
   ],
   "awards_honours": [
+   {
+    "date": "2026-12-16",
+    "fact": "Narayanan, Chairman, ISRO and Secretary, Department of Space, Government of India , a distinguished space scientist and national leader, conferred the award.",
+    "ministry": "Ministry of Science & Technology",
+    "prid": "2350707",
+    "title": "CSIR-CRRI Wins National Project Excellence Award 2026 for ECOFIX: Turning Steel-Industry Waste into a Pan-India Road-Repair Solution",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350707"
+   },
    {
     "date": "2026-12-16",
     "fact": "He also released the Compendium of Technical Papers and presented awards to the authors of the best technical papers.",
@@ -12028,17 +12036,113 @@
     "prid": "2073905",
     "title": "Yoga at Work: Ayush Ministry’s Y-Break Emerges as Top Performer on iGOT Platform",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073905"
-   },
-   {
-    "date": "2024-11-15",
-    "fact": "The winner will receive the coveted Silver Peacock, a cash prize of Rupees 10 lakh and a Commendation.",
-    "ministry": "Ministry of Information & Broadcasting",
-    "prid": "2073654",
-    "title": "Five International and Two Indian Debut Directors to Compete for Silver Peacock at IFFI 2024",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073654"
    }
   ],
   "big_figures": [
+   {
+    "date": "2026-12-17",
+    "fact": "The enhancement in the Financial Powers has been made up to Rs 1,000 Crore for Secretary, Department of Military Affairs (DMA) in Ammunition, Fuel, Naval, Aviation stores etc.",
+    "ministry": "Ministry of Defence",
+    "prid": "2350793",
+    "title": "Raksha Mantri releases revised Delegation of Financial Powers of CFAs within Ministry of Defence",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350793"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "2 lakh from the Prime Minister's National Relief Fund (PMNRF) to the next of kin of each of those who lost their lives, while the injured would be given Rs.",
+    "ministry": "Prime Minister's Office",
+    "prid": "2350725",
+    "title": "Prime Minister condoles the loss of lives in the mishap in Asansol, West Bengal",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350725"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "The event was organized to celebrate the nation’s landmark achievement of lifting nearly 50 crore citizens out of poverty and advancing inclusive socio-economic development across the North Eastern Region.",
+    "ministry": "Ministry of Development of North-East Region",
+    "prid": "2350715",
+    "title": "Ministry of DoNER Celebrates India’s Historic Achievement of Lifting Nearly 50 Crore Citizens Out of Poverty",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350715"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "The event commemorated India's landmark achievement of uplifting 50 crore citizens out of poverty.",
+    "ministry": "Ministry of Food Processing Industries",
+    "prid": "2350667",
+    "title": "Ministry of Food Processing Industries celebrates India's historic achievement of uplifting 50 crore citizens out of poverty",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350667"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "As per World Bank data, he said, about 50 crore people have risen above the poverty line, which is a matter of celebration and pride for the nation.",
+    "ministry": "Ministry of Rural Development",
+    "prid": "2350631",
+    "title": "50 crore people rise above the poverty line, with extreme poverty declining to just 2.6%; the four departments under the Ministries of Agriculture & Farmers Welfare and Rural Development present historic figures at a workshop in Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350631"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "As per World Bank data, he said, about 50 crore people have risen above the poverty line, which is a matter of celebration and pride for the nation.",
+    "ministry": "Ministry of Agriculture &\nFarmers Welfare",
+    "prid": "2350628",
+    "title": "50 crore people rise above the poverty line, with extreme poverty declining to just 2.6%; the four departments under the Ministries of Agriculture & Farmers Welfare and Rural Development present historic figures at a workshop in Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350628"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "Between April 2025 and October 2026, these centres provided services to over 2.42 lakh outpatients and 22,474 inpatients.",
+    "ministry": "Ministry of Health and Family Welfare",
+    "prid": "2350602",
+    "title": "Union Health Minister Shri Jagat Prakash Nadda Reaffirms Government's Commitment to a Drug-Free India during Visit to Institute of Mental Health, Kilpauk, Chennai",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350602"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "Union Minister for Environment, Forest and Climate Change (EFCC), Shri Bhupender Yadav, today acknowledged and appreciated the contribution of Ministry officials and other stakeholders towards India's historic achievement of lifting nearly 50 crore people out of poverty.",
+    "ministry": "Ministry of Environment, Forest and Climate Change",
+    "prid": "2350597",
+    "title": "Union Environment Minister acknowledges contributions of Ministry officials and Stakeholders in India's achievement of Lifting nearly 50 crore People out of Poverty",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350597"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "According to the World Bank's India Poverty & Equity Brief, October 2026 , the number of people living below the international poverty line of $4.20 per day declined from 72.8 crore in 2011 to 23.2 crore in 2023, representing a reduction of nearly 49.6 crore people living below the poverty threshold .",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "prid": "2350563",
+    "title": "Ministry of Social Justice and Empowerment to Organise Day-long Programme to Celebrate Historic Achievement of Nearly 50 Crore Citizens Moving Out of Poverty",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350563"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "To meet the projected demand, the study estimates a requirement for eight additional large and jumbo-sized Trailing Suction Hopper Dredgers (TSHDs) and three large, heavy-duty and mega-sized Cutter Suction Dredgers (CSDs), with an estimated investment of ₹11,500 crore.",
+    "ministry": "NITI Aayog",
+    "prid": "2350559",
+    "title": "NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infrastructure Development”",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350559"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "Highlighting the significance of bringing 50 crore citizens out of poverty in a country with a population of more than 140 crore, the Union Minister underscored the Prime Minister's unwavering commitment for a strong, inclusive Viksit Bharat @2047.",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "prid": "2350556",
+    "title": "Sashakt Udyam, Samriddh Bharat: Celebrating India's Historic Achievement of Lifting 50 Crore Citizens Out of Poverty",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350556"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "Shri Amit Shah said that around 15 crore tissue culture plants would be made available to farmers through these production units, which would enhance productivity and increase farmers’ income.",
+    "ministry": "Ministry of Cooperation",
+    "prid": "2350541",
+    "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah reviews the activities and future roadmap of Bharatiya Beej Sahakari Samiti Limited (BBSSL) in New Delhi today",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350541"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "He inaugurated a Multipurpose Integrated Sports Indoor Hall in Shillong and announced a ₹150 crore high-altitude training centre.",
+    "ministry": "Ministry of Youth Affairs and Sports",
+    "prid": "2350528",
+    "title": "Year-End Review 2026: Major Achievements and Milestones of the Department of Sports",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350528"
+   },
    {
     "date": "2026-12-16",
     "fact": "The Ministry of Women & Child Development (MWCD) today organised an event in New Delhi to celebrate its contribution to India’s achievement of lifting 50 crore citizens out of poverty during 2011–2023.",
@@ -16734,113 +16838,17 @@
     "prid": "2329491",
     "title": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329491"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The Union Cabinet, chaired by the Prime Minister Shri Narendra Modi, has approved the Khelo India Sports Goods Manufacturing Scheme with a total outlay of Rs.1,856.67 crore for the period 2026 to 2033-34.",
-    "ministry": "Ministry of Youth Affairs and Sports",
-    "prid": "2329489",
-    "title": "Cabinet approves Khelo India Sports Goods Manufacturing Scheme for Building a Globally Competitive Sports Manufacturing Ecosystem",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329489"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The combined impact on the exchequer on account of increase in both Dearness Allowance and Dearness Relief would be Rs.10,016.10 crore per annum.",
-    "ministry": "Ministry of Finance",
-    "prid": "2329485",
-    "title": "Cabinet approves Dearness Allowance to Central Government employees and Dearness Relief to Pensioners",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329485"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The combined impact on the exchequer on account of increase in both Dearness Allowance and Dearness Relief would be Rs.10,016.10 crore per annum.",
-    "ministry": "Cabinet",
-    "prid": "2329484",
-    "title": "Cabinet approves Dearness Allowance to Central Government employees and Dearness Relief to Pensioners",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329484"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The scheme outlay is Rs.7,395.55 crore, comprising a Central Share of Rs.4,869.48 crore and a State Share of Rs.2,526.07 crore.",
-    "ministry": "Cabinet",
-    "prid": "2329483",
-    "title": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329483"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The Union Cabinet, chaired by the Prime Minister Shri Narendra Modi, has approved the Khelo India Sports Goods Manufacturing Scheme with a total outlay of Rs.1,856.67 crore for the period 2026 to 2033-34.",
-    "ministry": "Cabinet",
-    "prid": "2329481",
-    "title": "Cabinet approves Khelo India Sports Goods Manufacturing Scheme for Building a Globally Competitive Sports Manufacturing Ecosystem",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329481"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "Highlighting progress under the flagship schemes, he said that around 53 lakh rooftop solar systems had been installed under PM Surya Ghar Muft Bijli Yojana, benefiting about 63 lakh households.",
-    "ministry": "Ministry of Power",
-    "prid": "2329438",
-    "title": "Shri Shripad Yesso Naik, MoS for Power and New & Renewable Energy, leads Indian delegation to Singapore International Energy Week 2026",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329438"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "Enforcement activities under tobacco control laws resulted in fines exceeding ₹1 crore, highlighting the emphasis placed on regulatory compliance alongside awareness generation.",
-    "ministry": "Ministry of Health and Family Welfare",
-    "prid": "2329431",
-    "title": "Union MoS Shri Prataprao Jadhav Launches Tobacco-Free Youth Campaign 4.0, Calls Upon Youth to Lead Nationwide Movement Against Tobacco and Addiction",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329431"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "India also has a thriving start-up ecosystem, with 2.50 lakh startups supporting over 25.42 lakh jobs across more than 770 districts and 56 industries.",
-    "ministry": "Ministry of Commerce & Industry",
-    "prid": "2329411",
-    "title": "Commerce and Industry Minister Shri Piyush Goyal Meets H.S.H. Hereditary Prince Alois of Liechtenstein",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329411"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The approved outlay of ₹ 8,240 crore covers development costs, three developmental flights, essential facilities, programme management and the launch campaign.",
-    "ministry": "PIB Backgrounder",
-    "prid": "2329355",
-    "title": "India's New-Age Space Technologies",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329355"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "SECL has undertaken cleanliness activities at 226 sites against a target of 225, covering more than 47 lakh square feet of area against the target of 40 lakh square feet.",
-    "ministry": "Ministry of Coal",
-    "prid": "2329341",
-    "title": "SECL Surpasses Key Targets under Special Campaign 6, Generates ₹26.17 Crore through Scrap Disposal",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329341"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The Union Cabinet approved the Mission in January 2023 with an outlay of Rs19,744 crore.",
-    "ministry": "PIB Backgrounder",
-    "prid": "2329321",
-    "title": "Green Hydrogen",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329321"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "In total around 55,000 e-cigarettes valued at Rs 13.50 crore were seized along with the cover cargo under relevant sections of Customs Act.",
-    "ministry": "Ministry of Finance",
-    "prid": "2329318",
-    "title": "DRI seizes around 55,000 e-cigarettes worth more than Rs. 13.5 crore in two operations at Syama Prasad Mookerjee Port in Kolkata",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329318"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "He highlighted the expansion of the country’s startup ecosystem from approximately 400 startups in 2014 to more than 2.3 lakh today.",
-    "ministry": "Ministry of Science & Technology",
-    "prid": "2329291",
-    "title": "Prime Minister Shri Narendra Modi inaugurates Emerging Science, Technology and Innovation Conclave 2026",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329291"
    }
   ],
   "cabinet_approvals": [
+   {
+    "date": "2026-12-16",
+    "fact": "On July 31, 2026, the Union Cabinet took a major step toward building a stronger, more integrated sports ecosystem by approving a revamped Khelo India Scheme and enhanced ANSF Scheme with a combined outlay of ₹36,441 crore for the period 2026-27 to 2030-31.",
+    "ministry": "Ministry of Youth Affairs and Sports",
+    "prid": "2350528",
+    "title": "Year-End Review 2026: Major Achievements and Milestones of the Department of Sports",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350528"
+   },
    {
     "date": "2026-12-16",
     "fact": "In a significant step towards strengthening social security for vulnerable sections of society, the Union Cabinet, chaired by the Prime Minister Shri Narendra Modi, approved the continuation of NSAP for five years, from 2026–27 to 2030–31, with a total outlay of ₹53,428 crores.",
@@ -21632,17 +21640,25 @@
     "prid": "2115865",
     "title": "PARLIAMENT QUESTION: EXPENDITURE UNDER NATIONAL QUANTUM MISSION",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2115865"
-   },
-   {
-    "date": "2025-03-27",
-    "fact": "The Union Cabinet had approved the implementation of Jal Jeevan Mission for five years i.e.",
-    "ministry": "Ministry of Jal Shakti",
-    "prid": "2115688",
-    "title": "PARLIAMENT QUESTION: TARGETS UNDER 'HAR GHAR NAL SE JAL' AND 'SWACHH BHARAT MISSION'",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2115688"
    }
   ],
   "infrastructure": [
+   {
+    "date": "2026-12-17",
+    "fact": "In a significant milestone for Jharkhand and its youth, the state is set to get its own independent National Cadet Corps (NCC) Directorate, which will be formally inaugurated on December 18, 2026, in Ranchi.",
+    "ministry": "Ministry of Defence",
+    "prid": "2350872",
+    "title": "Raksha Rajya Mantri to Grace the Raising Ceremony of Independent NCC Directorate in Ranchi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350872"
+   },
+   {
+    "date": "2026-12-16",
+    "fact": "Hon’ble Prime Minister Shri Narendra Modi inaugurated the championship virtually.",
+    "ministry": "Ministry of Youth Affairs and Sports",
+    "prid": "2350528",
+    "title": "Year-End Review 2026: Major Achievements and Milestones of the Department of Sports",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350528"
+   },
    {
     "date": "2026-12-16",
     "fact": "The event commenced with the ceremonial lighting of the lamp, marking the inauguration of the conference.",
@@ -26426,25 +26442,17 @@
     "prid": "2306007",
     "title": "SURGEON VICE ADMIRAL DILIP RAGHAVAN ASSUMES APPOINTMENT OF DIRECTOR GENERAL HOSPITAL SERVICES (ARMED FORCES)",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306007"
-   },
-   {
-    "date": "2026-09-02",
-    "fact": "Scindia, inaugurates the renovated Shivpuri Head Post Office in Madhya Pradesh",
-    "ministry": "Ministry of Communications",
-    "prid": "2305981",
-    "title": "Union Minister Shri Jyotiraditya M. Scindia lays foundation stone of India’s 7th Postal Training Centre in Shivpuri, Madhya Pradesh",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2305981"
-   },
-   {
-    "date": "2026-09-02",
-    "fact": "Union Minister for Environment, Forest and Climate Change, Shri Bhupender Yadav, today inaugurated a 2-day International Workshop on the theme ‘Tiger Landscapes: Conservation, Bioeconomy and Ecotourism as Pillars for Livelihood and Income Generation’ , in New Delhi.",
-    "ministry": "Ministry of Environment, Forest and Climate Change",
-    "prid": "2305823",
-    "title": "Union Environment Minister inaugurates International Workshop, themed ‘Tiger Landscapes: Conservation, Bioeconomy and Ecotourism for Livelihood and Income Generation’, in New Delhi",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2305823"
    }
   ],
   "reports_indices": [
+   {
+    "date": "2026-12-16",
+    "fact": "NITI Aayog today released its report titled “ The Role and Future of Dredging in Maritime Infrastructure Development”.",
+    "ministry": "NITI Aayog",
+    "prid": "2350559",
+    "title": "NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infrastructure Development”",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350559"
+   },
    {
     "date": "2026-12-16",
     "fact": "India ranked 38th in the Global Innovation Index 2026, sixth globally in patent filings (WIPO Report 2025) and third worldwide in research publications.",
@@ -31236,14 +31244,6 @@
     "prid": "2034917",
     "title": "ADOPTING BUILDING INFORMATION MODELLING (BIM) TO REDUCE PROJECT DELAYS, CONSTRUCTION COSTS AND SYSTEMIC INEFFICIENCIES: ECONOMIC SURVEY 2023-24",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2034917"
-   },
-   {
-    "date": "2024-07-19",
-    "fact": "Shri Sanjay Kumar Agarwal, Chairman, Central Board of Indirect Taxes and Customs (CBIC), along with other Members of the Board, released the National Time Release Study (NTRS) 2024 report.",
-    "ministry": "Ministry of Finance",
-    "prid": "2034465",
-    "title": "CBIC releases National Time Release Study (NTRS) 2024",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2034465"
    }
   ],
   "scheme_launches": [
