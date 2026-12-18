@@ -2,6 +2,38 @@
  "categories": {
   "agreements_mous": [
    {
+    "date": "2026-12-18",
+    "fact": "The Indian Navy and the United States Navy have signed a Memorandum of Arrangement (MoA) on Mutual Submarine Rescue Support and Cooperation under the Framework for the US–India Major Defence Partnership signed between the Government of India and the Government of the United States of America on 31 Oct 2025.",
+    "ministry": "Ministry of Defence",
+    "prid": "2351320",
+    "title": "INDIAN NAVY AND UNITED STATES NAVY SIGN MEMORANDUM OF ARRANGEMENT ON MUTUAL SUBMARINE RESCUE SUPPORT AND COOPERATION",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351320"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "On the occasion, NSIL signed its first commercial agreement from the new premises with GalaxEye for resale of satellite data and value-added solutions.",
+    "ministry": "Department of Space",
+    "prid": "2350944",
+    "title": "DEPARTMENT OF SPACE YEAR-END REVIEW 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "MSDE and Amazon exchanged an MoU relating to the Saheli platform to help women trained under MSDE initiatives showcase and sell their products directly.",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "prid": "2350922",
+    "title": "MSDE Launches B.E.T.I. National Campaign to Promote Skilling, Employment and Entrepreneurship for Women",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350922"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Following the conclusion of negotiations on 27 January 2026 , the agreement was signed on 16 December 2026 .",
+    "ministry": "PIB Backgrounder",
+    "prid": "2350894",
+    "title": "India-EU Free Trade Agreement",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350894"
+   },
+   {
     "date": "2026-12-17",
     "fact": "The leaders also noted the progress in implementing the India-EU Security and Defence Partnership signed in January 2026, including the setting up of the industry-led India-EU Defence Industry Forum.",
     "ministry": "Prime Minister's Office",
@@ -4768,38 +4800,6 @@
     "prid": "2219739",
     "title": "AYUSHEXCIL and Zepto Sign MoU to strengthen digital access and quality assurance of Ayush products",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219739"
-   },
-   {
-    "date": "2026-01-28",
-    "fact": "The Free Trade Agreement signed today brings innumerable benefits for businesses, MSMEs and innovators.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2219442",
-    "title": "Prime Minister shares glimpses of the conclusion of the historic India-EU Free Trade Agreement",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219442"
-   },
-   {
-    "date": "2026-01-27",
-    "fact": "She added that the Security and Defence Partnership concluded during this visit will open new opportunities for our defence industries.",
-    "ministry": "President's Secretariat",
-    "prid": "2219388",
-    "title": "PRESIDENT OF INDIA HOSTS PRESIDENT OF THE EUROPEAN COUNCIL AND PRESIDENT OF THE EUROPEAN COMMISSION",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219388"
-   },
-   {
-    "date": "2026-01-27",
-    "fact": "Prajapati signed the MoU on behalf of AIIA, while Prof.",
-    "ministry": "AYUSH",
-    "prid": "2219255",
-    "title": "AIIA New Delhi Signs Landmark MoU with CAYEIT",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219255"
-   },
-   {
-    "date": "2026-01-27",
-    "fact": "The agreement will be signed by Shri Anurag Sharma, Chairman, AYUSHEXCIL, and Shri Kaivalya Vohra, Co-Founder, Zepto.",
-    "ministry": "AYUSH",
-    "prid": "2219213",
-    "title": "AYUSHEXCIL and Zepto to sign MoU for promoting online access to authentic Ayush products tomorrow in New Delhi",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219213"
    }
   ],
   "appointments": [
@@ -7237,6 +7237,22 @@
    }
   ],
   "awards_honours": [
+   {
+    "date": "2026-12-17",
+    "fact": "The Union Minister presented awards to the Officer Trainees, including Best Overall Officer Trainee Award to Shri Abhishek K H, and the Best House Trophy to House Dhairya.",
+    "ministry": "Ministry of Communications",
+    "prid": "2350948",
+    "title": "Special Foundation Course 2026 concludes at NCA-F; Union Minister of Communications Shri Jyotiraditya M. Scindia presides over the Valedictory Programme",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350948"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "On 9 April 2026, ISRO was conferred the AIMA Special Award for Public Service Excellence for 2025 at the National Leadership Conclave of the All India Management Association (AIMA) in New Delhi.",
+    "ministry": "Department of Space",
+    "prid": "2350944",
+    "title": "DEPARTMENT OF SPACE YEAR-END REVIEW 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+   },
    {
     "date": "2026-12-16",
     "fact": "Narayanan, Chairman, ISRO and Secretary, Department of Space, Government of India , a distinguished space scientist and national leader, conferred the award.",
@@ -12020,25 +12036,161 @@
     "prid": "2074107",
     "title": "Prime Minister conferred with the national award - “Grand Commander of the Order of Niger”",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2074107"
-   },
-   {
-    "date": "2024-11-17",
-    "fact": "Anil Joshi, the Guest of Honour, presented awards to students for best poster presentations",
-    "ministry": "Ministry of Science & Technology",
-    "prid": "2074106",
-    "title": "CSIR-NIScPR Takes Traditional Knowledge Global with CDTK 2024",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2074106"
-   },
-   {
-    "date": "2024-11-16",
-    "fact": "Jitendra Singh, Union Minister of State for the Department of Personnel and Training (DoPT), presented the award to Dr.",
-    "ministry": "AYUSH",
-    "prid": "2073905",
-    "title": "Yoga at Work: Ayush Ministry’s Y-Break Emerges as Top Performer on iGOT Platform",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073905"
    }
   ],
   "big_figures": [
+   {
+    "date": "2026-12-18",
+    "fact": "562.12 crore in FY 2021-22 (H2) to Rs.",
+    "ministry": "Ministry of Defence",
+    "prid": "2351324",
+    "title": "India Optel Limited Upgraded from Schedule ‘B’ to Schedule ‘A’ Category of CPSE",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351324"
+   },
+   {
+    "date": "2026-12-18",
+    "fact": "With this approval, the cumulative value of approved Strategic Investment Plans under PM-SETU has increased to ₹5,655 crore across 24 ITI clusters.",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "prid": "2351317",
+    "title": "PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Gujarat",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351317"
+   },
+   {
+    "date": "2026-12-18",
+    "fact": "The Scheme has an outlay of Rs 4,371.10 crore for the period FY 2026-27 to FY 2030-31.",
+    "ministry": "PIB Backgrounder",
+    "prid": "2351261",
+    "title": "VISTAR Scheme",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351261"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Virendra Kumar highlighted that approximately 49.6 crore people moved out of moderate poverty between 2011 and 2023, while around 30.7 crore people moved above the extreme poverty threshold during the same period.",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "prid": "2351151",
+    "title": "Ministry of Social Justice and Empowerment Organises Special Interaction Programme to Celebrate the Historic Achievement of Nearly 50 Crore People Moving Out of Poverty",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351151"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Referring to the overwhelming response to the existing two Vande Bharat services, which have already carried more than 17 lakh passengers, Dr.",
+    "ministry": "Ministry of Personnel, Public Grievances & Pensions",
+    "prid": "2351117",
+    "title": "PM Modi’s Vision of ‘Train to Kashmir’ defines unification of hearts, says Dr. Jitendra Singh during the launching of the third Vande Bharat train between Jammu and Srinagar",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351117"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Jitendra Singh said India’s Gross Expenditure on Research and Development (GERD) has more than tripled from ₹79,355.89 crore in 2013-14 to ₹2,44,767.81 crore in 2023-24, reflecting the country’s growing investment in research, innovation and scientific capabilities.",
+    "ministry": "Ministry of Science & Technology",
+    "prid": "2351116",
+    "title": "Science & Technology Initiatives made Immense Contribution to Lifting 50 Crore Indians Out of Poverty; PM Modi’s Vision Transforms India’s Fight Against Poverty: Dr. Jitendra Singh",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351116"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "According to the report, between 2011 and 2023, approximately 49.6 crore people moved above the poverty line used for lower-middle-income countries, while 30.7 crore people moved out of extreme poverty.",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "prid": "2351115",
+    "title": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351115"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "He expressed happiness that NAFED has today crossed a turnover of ₹30,000 crore and a profit of ₹500 crore.",
+    "ministry": "Ministry of Cooperation",
+    "prid": "2351093",
+    "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah inaugurates the renovated headquarters of NAFED in New Delhi and performs Bhoomi Pujan and lays foundation stones of three cooperative projects in Delhi, Gujarat and Haryana",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351093"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Coverage: As of 02.12.2026, ULPIN has been rolled out in 31 States/UTs and assigned to more than 41.21 crore land parcels.",
+    "ministry": "Ministry of Rural Development",
+    "prid": "2351092",
+    "title": "Year- End Review 2026: Department of Land Resources",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351092"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "According to the World Bank’s Poverty and Equity Brief (October 2026), India’s poverty rate at the lower-middle-income poverty line of $4.20 a day declined from 57.7% in 2011 to 16.1% in 2023.",
+    "ministry": "Ministry of Ports, Shipping and Waterways",
+    "prid": "2351087",
+    "title": "Nearly 50 Crore Indians Move Out of Poverty, Reflecting Decisive Shift From Welfare to Empowerment: Sarbananda Sonowal",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351087"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "With a combined market of approximately USD 24 trillion (₹2,091.6 lakh crore) and nearly 2 billion people , the FTA, described as the ‘mother of all deals’ , marks a new chapter in bilateral economic engagement.",
+    "ministry": "PIB Backgrounder",
+    "prid": "2351082",
+    "title": "India and European Union Free Trade Agreement Signed",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351082"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Procurement of 402 medical equipment items, amounting to ₹238.47 crore, is being undertaken through HITES.",
+    "ministry": "Ministry of Health and Family Welfare",
+    "prid": "2351078",
+    "title": "AIIMS Madurai Set for Major Operational Milestones in 2027; OPD Services to Begin on Pongal and IPD Services on Tamil New Year: Union Health Minister Shri J.P. Nadda",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351078"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Seed from 10,000 quintals per variety could cover about 25,000 hectares and add roughly ₹108 crore in farmer income.",
+    "ministry": "Ministry of Science & Technology",
+    "prid": "2351048",
+    "title": "Department of Biotechnology (DBT) Year End Review 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351048"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "The trade fair envisages an estimated business potential of over ₹500 crore in the medium term.",
+    "ministry": "Ministry of Tribal Affairs",
+    "prid": "2351019",
+    "title": "Ministry of Tribal Affairs to organize Rani Durgavati Mahila Sammelan on 18th December 2026 at Bharat Mandapam, New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351019"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "A total of 112.35 crore successful transactions amounting to ₹1.55 lakh crore were credited directly to the bank accounts of beneficiaries during this period.",
+    "ministry": "Ministry of Finance",
+    "prid": "2351009",
+    "title": "Department of Expenditure Year End Review 2026:",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351009"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "The TMZ has received widespread interest from investors across the country, with over 5,500 crore investment proposals received through three roadshows, The project also has the potential to generate over 20,000 employment opportunities.",
+    "ministry": "Ministry of Communications",
+    "prid": "2350972",
+    "title": "Union Minister of Communications Shri Jyotiraditya M. Scindia to review preparations of Telecom Manufacturing Zone ahead of Bhumi Pujan ceremony",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350972"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "In telecom, internet connections have risen from about 25 crore in 2014 to 120 crore, and the cost of 1 GB of data has fallen from ₹269 in 2014 to about ₹8, a drop of 97% that has democratised telecom for 1.4 billion people.",
+    "ministry": "Ministry of Communications",
+    "prid": "2350948",
+    "title": "Special Foundation Course 2026 concludes at NCA-F; Union Minister of Communications Shri Jyotiraditya M. Scindia presides over the Valedictory Programme",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350948"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Despite more than 1.4 crore candidates trained under PMKVY, many women remain outside employment.",
+    "ministry": "Ministry of Skill Development and Entrepreneurship",
+    "prid": "2350922",
+    "title": "MSDE Launches B.E.T.I. National Campaign to Promote Skilling, Employment and Entrepreneurship for Women",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350922"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Merchandise exports from India increased by 16.4% (on Compound Annual Growth Rate basis) from USD 41.36 billion in 2020-21 to USD 75.85 billion in 2024-25.",
+    "ministry": "PIB Backgrounder",
+    "prid": "2350894",
+    "title": "India-EU Free Trade Agreement",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350894"
+   },
    {
     "date": "2026-12-17",
     "fact": "The enhancement in the Financial Powers has been made up to Rs 1,000 Crore for Secretary, Department of Military Affairs (DMA) in Ammunition, Fuel, Naval, Aviation stores etc.",
@@ -16686,161 +16838,33 @@
     "prid": "2330009",
     "title": "Advancing Universal and Inclusive Senior Care: Ayushman Vay Vandana Marks Two Years of Transforming Healthcare for Elderly Citizens",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2330009"
-   },
-   {
-    "date": "2026-10-29",
-    "fact": "At around 10:30 AM, he will lay the foundation stone, inaugurate and dedicate to the nation various development projects worth over ₹14,000 crore in Banaskantha.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2329999",
-    "title": "PM to Visit Gujarat on 30-31 October",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329999"
-   },
-   {
-    "date": "2026-10-29",
-    "fact": "The IndiaAI Mission , approved with an outlay of ₹ 10,371.92 crore , is broadening access to computing resources.",
-    "ministry": "PIB Backgrounder",
-    "prid": "2329978",
-    "title": "Cloud Ecosystem in India",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329978"
-   },
-   {
-    "date": "2026-10-29",
-    "fact": "The settlements, concluded with the Centre of Indian Trade Unions (CITU) and the All India Trade Union Congress (AITUC), are expected to extend financial benefits amounting to approximately ₹3.36 crore to 217 workers over the next five years.",
-    "ministry": "Ministry of Labour & Employment",
-    "prid": "2329951",
-    "title": "Settlements Worth ₹3.36 Crore for 217 Workers of UltraTech, Bathinda",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329951"
-   },
-   {
-    "date": "2026-10-29",
-    "fact": "Fulfilling these comprehensive domestic and international agreements would require aggregate capital investment exceeding ₹90,000 Crore (approximately USD 9.5 Billion).",
-    "ministry": "Ministry of New and Renewable Energy",
-    "prid": "2329940",
-    "title": "India Leads Globally with Green Hydrogen Offtake Commitments Exceeding 5.5 Lakh MTPA Till October 2026",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329940"
-   },
-   {
-    "date": "2026-10-29",
-    "fact": "On 30 September 2026, the Government approved increased MSPs for all mandated Rabi crops for the Rabi Marketing Season (RMS) 2027-28 , with an estimated ₹ 90,962 crore to be paid to farmers for 324 lakh metric tonnes (MT) of produce.",
-    "ministry": "PIB Backgrounder",
-    "prid": "2329868",
-    "title": "Minimum Support Price for Rabi: Marketing Season 2027-28",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329868"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The Ministry of Micro, Small and Medium Enterprises (MSME), Government of India, achieved another significant milestone in promoting self-employment and grassroots entrepreneurship with the release of ₹1,000 crore in Margin Money (MM) subsidy under the Prime Minister’s Employment Generation Programme (PMEGP).",
-    "ministry": "Ministry of Micro,Small & Medium Enterprises",
-    "prid": "2329819",
-    "title": "Union Minister for MSME Shri Jitan Ram Manjhi releases ₹1,000 Crore Margin Money Subsidy under PMEGP to support 11,333 new Micro Enterprises across India",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329819"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "He noted that sustained efforts to strengthen governance and improve the delivery of welfare schemes had helped nearly 25 crore people move out of multidimensional poverty.",
-    "ministry": "Prime Minister's Office",
-    "prid": "2329801",
-    "title": "PM chairs 54th PRAGATI Meeting",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329801"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "GeM has reduced transaction charges from 0.50% to 0.30% of the order value.",
-    "ministry": "Ministry of Commerce & Industry",
-    "prid": "2329780",
-    "title": "GeM Samvad 2026 Highlights Reforms to Improve Public Procurement Access and Affordability for MSEs",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329780"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The Secretary was apprised that under the Nasha Mukt Bharat Abhiyaan, awareness and outreach activities have covered all districts of Assam, reaching 27.71 lakh people through 6,575 activities across 10,614 educational institutions.",
-    "ministry": "Ministry of Social Justice & Empowerment",
-    "prid": "2329762",
-    "title": "Union Secretary Shri Sudhansh Pant Reviews Implementation of Welfare Schemes in Assam",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329762"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "From FY 2022-23 to 22 September 2026, 44.75 lakh apprentices were engaged , supported by 47,452 active establishments .",
-    "ministry": "Ministry of Skill Development and Entrepreneurship",
-    "prid": "2329739",
-    "title": "MSDE Calls Upon CPSEs to Accelerate Apprenticeship Engagement with Focus on Outcomes and Inclusion",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329739"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "Department of Telecommunications has been supporting indigenous R&D efforts from the laboratory to the market through the Telecommunications Technology Development Fund, or TTDF, and we have so far supported over 130 projects worth to the tune of about ₹ 500 crore.",
-    "ministry": "Ministry of Communications",
-    "prid": "2329732",
-    "title": "DoT Leads Thematic Session on ‘Intelligent Networks and Quantum Communication’ at ESTIC 2026",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329732"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "An award pool of over ₹1 crore was instituted across district, state and national levels.",
-    "ministry": "Ministry of Education",
-    "prid": "2329723",
-    "title": "Union Minister of State for Education Felicitates Winners of Viksit Bharat Buildathon 2025",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329723"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "He added that with India’s senior citizen population projected to reach 23 crore by 2036, the need for a comprehensive and responsive support system is becoming increasingly important.",
-    "ministry": "PIB Backgrounder",
-    "prid": "2329714",
-    "title": "Atal Vayo Abhyuday Yojana Strengthens India’s Commitment to Dignified Ageing",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329714"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "As per the CPSE-wise progress figures compiled for the campaign, 3.42 lakh square feet of space has been freed, registering an increase of 13.20% over the achievement of the previous year (3.03 lakh square feet) .",
-    "ministry": "Ministry of Petroleum & Natural Gas",
-    "prid": "2329700",
-    "title": "Ministry of Petroleum & Natural Gas Makes Significant Progress under Special Campaign 6 ; Frees Over 3.42 Lakh Sq. Ft. of Space and Generates ₹49.46 Crore through Scrap Disposal",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329700"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "Alongside these responsibilities, Meera participates in fairs, public markets and exhibitions to sell her handmade products, earning approximately Rs 8,000 per month.",
-    "ministry": "Ministry of Social Justice & Empowerment",
-    "prid": "2329672",
-    "title": "From The Streets To Self-Reliance",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329672"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "Reduction in Minimum Turnover Criterion: The minimum turnover requirement has been reduced from ₹200 crore to ₹100 crore under Part 2 category of the scheme, enabling greater participation by MSMEs and mid-sized manufacturing units.",
-    "ministry": "Ministry of Textiles",
-    "prid": "2329667",
-    "title": "Ministry of Textiles to Open PLI Scheme Portal for accepting new applications from 1st November 2026",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329667"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The Union Cabinet, chaired by Prime Minister Narendra Modi, today approved the Container Manufacturing Promotion Scheme (CMPS), a Rs 10,000 crore programme announced in the Union Budget 2026-27 to build a globally competitive container manufacturing ecosystem in India.",
-    "ministry": "Ministry of Ports, Shipping and Waterways",
-    "prid": "2329666",
-    "title": "Cabinet approves Rs 10,000 Crore Scheme to Make India a Global Container Manufacturing Hub",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329666"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "Today, NEEL is maintaining sobriety, working regularly and earning approximately Rs 15,000 per month.",
-    "ministry": "Ministry of Social Justice & Empowerment",
-    "prid": "2329565",
-    "title": "From Substance Dependence To Self-Reliance Karim Nagar Telangana’s Neel’s Journey Of Recovery",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329565"
-   },
-   {
-    "date": "2026-10-28",
-    "fact": "The scheme outlay is Rs.7,395.55 crore, comprising a Central Share of Rs.4,869.48 crore and a State Share of Rs.2,526.07 crore.",
-    "ministry": "Ministry of Panchayati Raj",
-    "prid": "2329491",
-    "title": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2329491"
    }
   ],
   "cabinet_approvals": [
+   {
+    "date": "2026-12-18",
+    "fact": "The Union Cabinet approved the Viksit Bharat Initiative for Statistical Transformation, Analytics & Research (VISTAR), a Central Sector Scheme of the Ministry of Statistics and Programme Implementation on 4 th November , 2026.",
+    "ministry": "PIB Backgrounder",
+    "prid": "2351261",
+    "title": "VISTAR Scheme",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351261"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Note for submission to Cabinet Committee on Economic Affairs (CCEA) seeking approval for the proposal is under process.",
+    "ministry": "Ministry of Rural Development",
+    "prid": "2351092",
+    "title": "Year- End Review 2026: Department of Land Resources",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351092"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "BioE3 (Biotechnology for Economy, Environment and Employment) Policy approved by the Union Cabinet has been gamechanger for biotechnology and bioeconomy in our country.",
+    "ministry": "Ministry of Science & Technology",
+    "prid": "2351048",
+    "title": "Department of Biotechnology (DBT) Year End Review 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351048"
+   },
    {
     "date": "2026-12-16",
     "fact": "On July 31, 2026, the Union Cabinet took a major step toward building a stronger, more integrated sports ecosystem by approving a revamped Khelo India Scheme and enhanced ANSF Scheme with a combined outlay of ₹36,441 crore for the period 2026-27 to 2030-31.",
@@ -21616,33 +21640,73 @@
     "prid": "2116174",
     "title": "Cabinet approves Electronics Component Manufacturing Scheme for making India Atmanirbhar in electronics supply chain",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2116174"
-   },
-   {
-    "date": "2025-03-28",
-    "fact": "The Union Cabinet chaired by the Prime Minister Shri Narendra Modi today approved the Electronics Component Manufacturing Scheme with a funding of Rs.22,919 crore to make India Atmanirbhar in electronics supply chain.",
-    "ministry": "Cabinet",
-    "prid": "2116172",
-    "title": "Cabinet approves Electronics Component Manufacturing Scheme for making India Atmanirbhar in electronics supply chain",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2116172"
-   },
-   {
-    "date": "2025-03-27",
-    "fact": "Approved by the Union Cabinet on 24th August 2024, the policy aims to transform India into a global biotech powerhouse by fostering high-performance biomanufacturing and addressing key pillars of the economy, environment , and employment .",
-    "ministry": "Ministry of Science & Technology",
-    "prid": "2115882",
-    "title": "The Rise of India’s Bioeconomy From $10bn to $165.75bn in a Decade",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2115882"
-   },
-   {
-    "date": "2025-03-27",
-    "fact": "The Union Cabinet approved the National Quantum Mission at an outlay of Rs.",
-    "ministry": "Ministry of Science & Technology",
-    "prid": "2115865",
-    "title": "PARLIAMENT QUESTION: EXPENDITURE UNDER NATIONAL QUANTUM MISSION",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2115865"
    }
   ],
   "infrastructure": [
+   {
+    "date": "2026-12-17",
+    "fact": "Union Minister of Textiles Shri Giriraj Singh today inaugurated the first meeting of the Coordination Committee for Export Promotion Councils (CCEPC) in the textiles sector at Sushma Swaraj Bhawan, New Delhi.",
+    "ministry": "Ministry of Textiles",
+    "prid": "2351131",
+    "title": "Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordination Committee for Export Promotion Councils in New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351131"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Jitendra Singh and Union Minister for Railways Ashwini Vaishnaw jointly flagged off the third Vande Bharat train connecting Jammu and Srinagar through video conferencing from New Delhi.",
+    "ministry": "Ministry of Personnel, Public Grievances & Pensions",
+    "prid": "2351117",
+    "title": "PM Modi’s Vision of ‘Train to Kashmir’ defines unification of hearts, says Dr. Jitendra Singh during the launching of the third Vande Bharat train between Jammu and Srinagar",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351117"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Museum of Word (Shabdalok), Kolkata: Inaugurated on 19 July 2026 at Belvedere House, in the campus of National Library ,Kolkata, as India's first immersive language museum with nine thematic galleries.",
+    "ministry": "Ministry of Culture",
+    "prid": "2351088",
+    "title": "Year End Review 2026: Ministry of Culture",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351088"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "The consignment was virtually flagged off by Chairman, APEDA, Shri Abhishek Dev, in the presence of senior officials of APEDA, representatives of the Government of West Bengal, the exporting firm and other stakeholders involved in the initiative.",
+    "ministry": "Ministry of Commerce & Industry",
+    "prid": "2351065",
+    "title": "APEDA Facilitates First-Ever Export of 5 MT of GI-Tagged Tulaipanji Rice and 8 MT of Gobindabhog Rice from West Bengal to USA",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351065"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Union Minister for Railways, Shri Ashwini Vaishnaw, and Minister of State (Independent Charge), Shri Jitendra Singh today flagged off the new Jammu Tawi-Srinagar Vande Bharat Express through video conferencing.",
+    "ministry": "Ministry of Railways",
+    "prid": "2351047",
+    "title": "​​​​​​​Union Minister for Railways Shri Ashwini Vaishnaw and Minister of State Shri Jitendra Singh Flag Off Third Pair of Vande Bharat Services on Jammu Tawi-Srinagar Route",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351047"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "The three-day India Women Trade Fair will be inaugurated by Shri C.",
+    "ministry": "Ministry of Tribal Affairs",
+    "prid": "2351019",
+    "title": "Ministry of Tribal Affairs to organize Rani Durgavati Mahila Sammelan on 18th December 2026 at Bharat Mandapam, New Delhi",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351019"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "and Department of Space, Government of India, will inaugurate Good Governance Week and launch the Prashasan Gaon Ki Ore Campaign 2026 on 18 December 2026 at the Civil Services Officers’ Institute, Chanakyapuri, New Delhi.",
+    "ministry": "Ministry of Personnel, Public Grievances & Pensions",
+    "prid": "2350967",
+    "title": "Dr. Jitendra Singh, Hon’ble Minister of State for Personnel, Public Grievances and Pensions, to inaugurate National event on Good Governance Practices on 18th December, 2026.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350967"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "NewSpace India Limited (NSIL) inaugurated its new office at GIFT House, GIFT City, Gandhinagar, Gujarat, on 12 February 2026 in the presence of senior officials of ISRO, NSIL and GIFT City.",
+    "ministry": "Department of Space",
+    "prid": "2350944",
+    "title": "DEPARTMENT OF SPACE YEAR-END REVIEW 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+   },
    {
     "date": "2026-12-17",
     "fact": "In a significant milestone for Jharkhand and its youth, the state is set to get its own independent National Cadet Corps (NCC) Directorate, which will be formally inaugurated on December 18, 2026, in Ranchi.",
@@ -26378,73 +26442,17 @@
     "prid": "2306688",
     "title": "Geothermal Energy",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306688"
-   },
-   {
-    "date": "2026-09-04",
-    "fact": "Shri Ramdas Athawale, Union Minister of State for Social Justice and Empowerment, inaugurated the issuance of NAMASTE Cards to waste pickers of the MCD Najafgarh Zone at a programme held at the MCD Community Hall, Matiala, in the National Capital.",
-    "ministry": "Ministry of Social Justice & Empowerment",
-    "prid": "2306622",
-    "title": "Union Minister Shri Ramdas Athawale Inaugurates Distribution of NAMASTE Cards to Waste Pickers in MCD Najafgarh Zone; Ayushman Cards Also Distributed Among Beneficiaries at New Delhi Event",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306622"
-   },
-   {
-    "date": "2026-09-03",
-    "fact": "Union Minister for Health & Family Welfare, Shri Jagat Prakash Nadda, today inaugurated the Centre for Advanced Bladder Diagnostics in the Department of Urology and the PET-CT and SPECT-CT facilities in the Department of Nuclear Medicine at VMMC and Safdarjung Hospital, New Delhi.",
-    "ministry": "Ministry of Health and Family Welfare",
-    "prid": "2306465",
-    "title": "Union Health Minister Shri J.P. Nadda inaugurates Centre for Advanced Bladder Diagnostics and PET-CT & SPECT-CT facilities at VMMC & Safdarjung Hospital",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306465"
-   },
-   {
-    "date": "2026-09-03",
-    "fact": "Union Home Minister and Minister of Cooperation Shri Amit Shah today inaugurated the new building of the Max Smart Super Speciality Hospital in Saket, Delhi.",
-    "ministry": "Ministry of Home Affairs",
-    "prid": "2306447",
-    "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah inaugurates new building of the Max Smart Super Speciality Hospital in Delhi",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306447"
-   },
-   {
-    "date": "2026-09-03",
-    "fact": "The Occupational Safety Training Programme under the National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme was inaugurated in West Bengal, with the first batch commencing for sanitation workers of the Durgapur Municipal Corporation.",
-    "ministry": "Ministry of Social Justice & Empowerment",
-    "prid": "2306424",
-    "title": "Occupational Safety Training under NAMASTE Scheme Inaugurated in West Bengal: First Batch Begins for Sanitation Workers of Durgapur Municipal Corporation",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306424"
-   },
-   {
-    "date": "2026-09-03",
-    "fact": "As part of the celebrations, a state-of-the-art Modular Operation Theatre and a Centre of Excellence were inaugurated, significantly strengthening the Institute’s clinical, academic and research infrastructure.",
-    "ministry": "AYUSH",
-    "prid": "2306404",
-    "title": "National Institute of Homoeopathy, Kolkata Celebrates Golden Jubilee",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306404"
-   },
-   {
-    "date": "2026-09-03",
-    "fact": "During his visit, the Vice-President will inaugurate the Advanced Instrumentation Facility at SAIF/CIL (Sophisticated Analytical Instrument Facility/Central Instrumentation Laboratories).",
-    "ministry": "Vice President's Secretariat",
-    "prid": "2306300",
-    "title": "Vice-President Shri C. P. Radhakrishnan to Visit Chandigarh on September 4",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306300"
-   },
-   {
-    "date": "2026-09-03",
-    "fact": "A consignment of 18 metric tonnes of four varieties of NPOP-certified ethnic rice from Tripura was flagged off on 2 September 2026 for export to Austria and the Netherlands, facilitated by the Agricultural and Processed Food Products Export Development Authority (APEDA).",
-    "ministry": "Ministry of Commerce & Industry",
-    "prid": "2306227",
-    "title": "APEDA Facilitates Flag-Off of 18 MT of NPOP-Certified Ethnic Rice from Tripura for Export to Austria and the Netherlands",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306227"
-   },
-   {
-    "date": "2026-09-02",
-    "fact": "He was commissioned into the Indian Navy on December 26, 1989.",
-    "ministry": "Ministry of Defence",
-    "prid": "2306007",
-    "title": "SURGEON VICE ADMIRAL DILIP RAGHAVAN ASSUMES APPOINTMENT OF DIRECTOR GENERAL HOSPITAL SERVICES (ARMED FORCES)",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306007"
    }
   ],
   "reports_indices": [
+   {
+    "date": "2026-12-17",
+    "fact": "BRIC has been recognised as a top-ranked government institution in health sciences and second in biological sciences in the Nature Index India rankings which reflects the quality and commitment of our scientific community.",
+    "ministry": "Ministry of Science & Technology",
+    "prid": "2351048",
+    "title": "Department of Biotechnology (DBT) Year End Review 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351048"
+   },
    {
     "date": "2026-12-16",
     "fact": "NITI Aayog today released its report titled “ The Role and Future of Dredging in Maritime Infrastructure Development”.",
@@ -31236,17 +31244,25 @@
     "prid": "2034973",
     "title": "INDIA’S REAL GDP PROJECTED TO GROW BETWEEN 6.5–7 PER CENT IN 2024-25",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2034973"
-   },
-   {
-    "date": "2024-07-22",
-    "fact": "“As part of building ‘AI in India and AI for India’, the first edition of the IndiaAI was released in October 2023”, notes the Survey.",
-    "ministry": "Ministry of Finance",
-    "prid": "2034917",
-    "title": "ADOPTING BUILDING INFORMATION MODELLING (BIM) TO REDUCE PROJECT DELAYS, CONSTRUCTION COSTS AND SYSTEMIC INEFFICIENCIES: ECONOMIC SURVEY 2023-24",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2034917"
    }
   ],
   "scheme_launches": [
+   {
+    "date": "2026-12-17",
+    "fact": "Accordingly, the Union Government, in October, 2020, launched a ‘Scheme for Special Assistance to States for Capital Expenditure’ under which 50-year interest free loan is provided to assist the States in boosting capital expenditure and enhance the productive capacity of the economy.",
+    "ministry": "Ministry of Finance",
+    "prid": "2351009",
+    "title": "Department of Expenditure Year End Review 2026:",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2351009"
+   },
+   {
+    "date": "2026-12-17",
+    "fact": "Reinforcing its commitment to technology-driven infrastructure management and user safety, NHAI has launched a pioneering initiative for the ‘Structural Health Monitoring’ (SHM) of critical Reinforced Earth (RE) or Reinforced Soil (RS) walls on National Highways.",
+    "ministry": "Ministry of Road Transport & Highways",
+    "prid": "2350951",
+    "title": "NHAI Implements Structural Health Monitoring for Reinforced Earth Walls",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350951"
+   },
    {
     "date": "2026-12-16",
     "fact": "The Ministry noted that the flagship women safety schemes of One Stop Centres, Women Helpline and Beti Bachao Beti Padhao were launched in 2015, and that no scheme of this kind existed earlier.",
@@ -36030,22 +36046,6 @@
     "prid": "2247750",
     "title": "SKILL INDIA DIGITAL HUB (SIDH) AND UNIFIED SKILLING ECOSYSTEM",
     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2247750"
-   },
-   {
-    "date": "2026-04-01",
-    "fact": "The Ministry of Civil Aviation (MoCA) launched the Regional Connectivity Scheme (UDAN) on 21 st October, 2016.",
-    "ministry": "Ministry of Development of North-East Region",
-    "prid": "2247696",
-    "title": "Connectivity and Development in the North East Region",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2247696"
-   },
-   {
-    "date": "2026-04-01",
-    "fact": "(v) DhartiAabaJanjatiya Gram Utkarsh Abhiyan: Hon'ble PM launched DhartiAabaJanjatiya Gram Utkarsh Abhiyan on 2nd October, 2024.",
-    "ministry": "Ministry of Tribal Affairs",
-    "prid": "2247612",
-    "title": "WELFARE INDICATORS AND DEVELOPMENT GAPS IN TRIBAL AREAS",
-    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2247612"
    }
   ]
  },
